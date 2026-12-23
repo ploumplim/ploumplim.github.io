@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Isle Compass — Case Study · Baptiste Moreau</title>
-<meta name="description" content="Case study: Isle Compass — a real-time companion web app for Archipelago multiworld randomizers (Node.js, WebSocket). Design, back-end, front-end and security by Baptiste Moreau." />
+<title>Isle Compass · Case Study · Baptiste Moreau</title>
+<meta name="description" content="Case study of Isle Compass, a real-time companion web app for Archipelago multiworld randomizers (Node.js, WebSocket). Design, back end, front end and security by Baptiste Moreau." />
 
 <!-- Favicon (inline accent square, no file needed) -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234C82F0'/%3E%3C/svg%3E" />
 
 <!-- Social preview (Open Graph / Twitter) -->
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Isle Compass — Case Study · Baptiste Moreau" />
-<meta property="og:description" content="A real-time companion app for Archipelago multiworld randomizers: live logic, interactive maps, room progress — and never a spoiler." />
+<meta property="og:title" content="Isle Compass · Case Study · Baptiste Moreau" />
+<meta property="og:description" content="A real-time companion app for Archipelago multiworld randomizers: live logic, interactive maps and room progress, with no spoilers." />
 <meta property="og:image" content="https://baptistemoreau.games/assets/og/isle-compass.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="627" />
@@ -115,12 +115,12 @@
     <div class="wrap">
       <p class="eyebrow" data-fr="node.js · application web temps réel · outil">node.js · real-time web app · tooling</p>
       <h1>Isle <span class="accent">Compass</span></h1>
-      <p class="subtitle" data-fr="Le compagnon en direct des parties Archipelago multiworld — outil personnel, non affilié">A live companion for Archipelago multiworld randomizers — personal tool, unaffiliated</p>
+      <p class="subtitle" data-fr="Un compagnon en direct pour les parties Archipelago multiworld. Outil personnel, non affilié à Archipelago.">A live companion for Archipelago multiworld randomizers. Personal tool, not affiliated with Archipelago.</p>
       <p class="role-line" data-fr="Développeur solo · <span class=&quot;hl&quot;>Programmeur Outils &amp; Systèmes</span> · UX/UI Designer"><span>Solo Developer</span> · <span class="hl">Tools &amp; Systems Programmer</span> · UX/UI Designer</p>
 
       <div class="lead">
-        <p data-fr="<strong>Archipelago</strong> mélange plusieurs jeux en un seul « multiworld » : les objets de ton jeu sont cachés dans les jeux de tes amis, et inversement. On joue souvent <strong>plusieurs jeux à la fois</strong>, en attendant les objets des autres — et on finit vite par ne plus savoir quoi faire ni où aller.">In <strong>Archipelago</strong>, several games are shuffled into one “multiworld”: the items of your game are hidden in your friends' games, and the other way around. You often play <strong>several games at once</strong> while waiting for the others' items — and quickly lose track of what to do and where to go.</p>
-        <p data-fr="J'ai conçu et développé seul <strong>Isle Compass</strong>, une <strong>application web en temps réel</strong> qui se connecte à la partie en <strong>lecture seule</strong> et répond à ces questions pour tous mes jeux d'une même room : ce qui est <strong>faisable</strong>, ce qui me <strong>bloque</strong>, ce que les autres <strong>attendent de moi</strong> — sans jamais rien dévoiler de ce que contient un check.">I designed and built on my own <strong>Isle Compass</strong>, a <strong>real-time web app</strong> that connects to the game <strong>read-only</strong> and answers those questions for all my games in a room: what is <strong>doable</strong>, what is <strong>blocking</strong> me, what the others <strong>are waiting for</strong> — without ever revealing what a check holds.</p>
+        <p data-fr="<strong>Archipelago</strong> mélange plusieurs jeux en un seul « multiworld » : les objets dont un joueur a besoin sont cachés dans les jeux des autres, et inversement. On joue souvent <strong>plusieurs jeux à la fois</strong> en attendant les objets des autres, et on ne sait vite plus quoi faire ni où aller.">In <strong>Archipelago</strong>, several games are shuffled into one “multiworld”: the items one player needs are hidden in the other players' games, and the other way around. People often play <strong>several games at once</strong> while waiting for items from the others, and it's easy to lose track of what to do and where to go.</p>
+        <p data-fr="J'ai conçu et développé seul <strong>Isle Compass</strong>, une <strong>application web en temps réel</strong> qui se connecte à la partie en <strong>lecture seule</strong> et répond à ces questions pour tous mes jeux d'une même room : ce qui est <strong>faisable</strong>, ce qui me <strong>bloque</strong> et ce que les autres <strong>attendent de moi</strong>, sans jamais dévoiler le contenu d'un check.">I designed and built <strong>Isle Compass</strong> on my own. It's a <strong>real-time web app</strong> that connects to the multiworld in <strong>read-only</strong> mode and answers those questions for all my games in a room: what's <strong>doable</strong>, what's <strong>blocking</strong> me and what the others <strong>are waiting for me to send</strong>, without ever revealing what a check contains.</p>
       </div>
 
       <div class="tags">
@@ -154,8 +154,8 @@
         <h2 data-fr="Le problème">The problem</h2>
       </div>
 
-      <p data-fr="Les outils existants couvrent chacun une partie du besoin : la page de suivi du site Archipelago liste les checks mais ne dit pas ce qui est faisable ; PopTracker dessine de belles cartes, mais pour <strong>un seul jeu</strong> et sans rien savoir de la room ; le Universal Tracker connaît la vraie logique du jeu, mais sous forme de liste brute. Quand on joue trois jeux dans la même partie, on jongle entre trois fenêtres et un salon Discord.">The existing tools each cover part of the need: the Archipelago website's tracker lists checks but doesn't say what is doable; PopTracker draws great maps, but for <strong>a single game</strong> and knows nothing about the room; the Universal Tracker knows the game's real logic, but as a raw list. When you play three games in the same multiworld, you juggle three windows and a Discord channel.</p>
-      <p data-fr="L'objectif : <strong>un seul écran</strong> pour toute la room, qui réunit la vraie logique, une carte en direct et ce que font les autres joueurs — et une règle absolue, <strong>aucun spoil</strong> : l'appli dit ce qu'il te manque, jamais où c'est.">The goal: <strong>one screen</strong> for the whole room, bringing together the real logic, a live map and what the other players are doing — with one absolute rule, <strong>no spoilers</strong>: the app tells you what you're missing, never where it is.</p>
+      <p data-fr="Les outils existants couvrent chacun une partie du besoin : la page de suivi du site Archipelago liste les checks sans dire lesquels sont faisables ; PopTracker dessine de belles cartes, mais pour <strong>un seul jeu</strong> et sans rien savoir de la room ; le Universal Tracker connaît la vraie logique du jeu, mais sous forme de liste brute. Jouer trois jeux dans la même partie, c'est jongler entre trois fenêtres et un salon Discord.">Each existing tool covers part of the need. The Archipelago website's tracker lists checks but doesn't say which ones are doable; PopTracker draws great maps, but for <strong>a single game</strong>, and knows nothing about the room; the Universal Tracker knows each game's real logic, but only as a raw list. Playing three games in the same multiworld means juggling three windows and a Discord channel.</p>
+      <p data-fr="L'objectif : <strong>un seul écran</strong> pour toute la room, qui réunit la vraie logique, une carte en direct et ce que font les autres joueurs, avec une règle stricte, <strong>aucun spoil</strong> : l'appli dit ce qui manque, jamais où ça se trouve.">The goal: <strong>one screen</strong> for the whole room, combining the real logic, a live map and what the other players are doing, with one strict rule, <strong>no spoilers</strong>: the app says what's missing, never where it is.</p>
 
       <div class="arch" aria-label="Architecture">
         <div class="node"><b data-fr="Room Archipelago">Archipelago room</b><span data-fr="Serveur de la partie (WebSocket)">The game server (WebSocket)</span></div>
@@ -185,10 +185,10 @@
         <div class="task-body">
           <p class="task-label" data-fr="Développeur solo · Programmeur Outils &amp; Systèmes · UX/UI Designer">Solo Developer · Tools &amp; Systems Programmer · UX/UI Designer</p>
           <h3 data-fr="De l'idée à l'outil utilisé en vraie partie">From the idea to a tool used in real sessions</h3>
-          <p data-fr="J'ai tout fait de bout en bout : la conception, le serveur, l'interface, la sécurité et les tests. L'appli tourne pendant nos vraies parties entre amis, et chaque fonctionnalité est née d'un besoin rencontré en jouant — puis a été retravaillée à partir des retours.">I did everything end to end: the design, the server, the interface, the security and the tests. The app runs during our real sessions with friends, and every feature came from a need met while playing — then was reworked from feedback.</p>
+          <p data-fr="J'ai tout fait de bout en bout : la conception, le serveur, l'interface, la sécurité et les tests. L'appli tourne pendant nos vraies parties entre amis ; chaque fonctionnalité est née d'un besoin rencontré en jouant, puis a été retravaillée à partir des retours.">I did everything myself: design, server, interface, security and tests. The app runs during our actual sessions with friends; every feature came from a need I ran into while playing, and was then reworked based on feedback.</p>
           <ul>
-            <li data-fr="<strong>Back-end</strong> : protocole réseau Archipelago, pilotage du Universal Tracker, lecture des packs PopTracker, capture de fenêtres Windows"><strong>Back-end</strong>: Archipelago network protocol, Universal Tracker driving, PopTracker pack parsing, Windows window capture</li>
-            <li data-fr="<strong>Front-end &amp; UX</strong> : interface en direct sans framework, carte zoomable, console, options d'affichage, anglais et français"><strong>Front-end &amp; UX</strong>: live interface without a framework, zoomable map, console, display options, English and French</li>
+            <li data-fr="<strong>Back-end</strong> : protocole réseau Archipelago, pilotage du Universal Tracker, lecture des packs PopTracker, capture de fenêtres Windows"><strong>Back end</strong>: Archipelago network protocol, driving the Universal Tracker, parsing PopTracker packs, capturing windows on Windows</li>
+            <li data-fr="<strong>Front-end &amp; UX</strong> : interface en direct sans framework, carte zoomable, console, options d'affichage, anglais et français"><strong>Front end &amp; UX</strong>: live interface with no framework, zoomable map, console, display options, English and French</li>
             <li data-fr="<strong>Sécurité &amp; qualité</strong> : audit, protection contre les autres sites, accès téléphone en lecture seule, tests automatiques"><strong>Security &amp; quality</strong>: audit, protection against other websites, read-only phone access, automated tests</li>
           </ul>
         </div>
@@ -204,7 +204,7 @@
         <h2 data-fr="Programmation : les systèmes">Programming: the systems</h2>
       </div>
 
-      <p data-fr="Un serveur <strong>Node.js sans aucune dépendance</strong> fait tout le travail lourd ; la page n'affiche que le résultat, mis à jour en direct.">A <strong>Node.js server with zero dependencies</strong> does all the heavy lifting; the page only displays the result, updated live.</p>
+      <p data-fr="Un serveur <strong>Node.js sans aucune dépendance</strong> fait tout le travail lourd ; la page n'affiche que le résultat, mis à jour en direct.">A <strong>Node.js server with zero dependencies</strong> does all the heavy work; the page only shows the result, updated live.</p>
 
       <div class="sys-tasks">
 
@@ -216,8 +216,8 @@
           <div class="task-body">
             <p class="task-label" data-fr="Logique · Universal Tracker">Logic · Universal Tracker</p>
             <h3 data-fr="La vraie logique de chaque jeu">Each game's real logic</h3>
-            <p data-fr="Plutôt que de réécrire la logique de chaque jeu, le serveur <strong>pilote le Universal Tracker sans fenêtre</strong> : il lui envoie des commandes et lit ses réponses, pour savoir quels checks sont faisables et ce qui manque à chacun des autres.">Instead of rewriting each game's logic, the server <strong>drives the Universal Tracker headless</strong>: it sends it commands and reads its answers, to know which checks are doable and what each of the others is missing.</p>
-            <p data-fr="Il additionne ensuite ces manques par item : « cet item ouvrirait 14 checks à lui seul ». C'est ce qui donne le <strong>conseil de hint</strong> — quel item demander quand on a assez de points — sans jamais dire où il est.">It then adds up those needs per item: “this item would open 14 checks on its own”. That's what powers the <strong>hint advice</strong> — which item to ask for when you have enough points — without ever saying where it is.</p>
+            <p data-fr="Plutôt que de réécrire la logique de chaque jeu, le serveur <strong>pilote le Universal Tracker sans fenêtre</strong> : il lui envoie des commandes et lit ses réponses pour savoir quels checks sont faisables et ce qui manque à chacun des autres joueurs.">Instead of rewriting each game's logic, the server <strong>drives the Universal Tracker headless</strong>: it sends commands and reads the answers to find out which checks are doable and what each of the other players is missing.</p>
+            <p data-fr="Il additionne ensuite ces manques par item (« cet item ouvrirait 14 checks à lui seul »). C'est ce qui alimente le <strong>conseil de hint</strong> : quel item demander une fois qu'on a assez de points, sans jamais dire où il se trouve.">It then totals those needs per item (“this item alone would open 14 checks”). That's what drives the <strong>hint advice</strong>: which item to ask for once the player has enough points, without ever saying where it is.</p>
             <details class="code-block">
               <summary><span data-fr="Voir le code · ut.mjs, une console pilotée par messages">See the code · ut.mjs, a console driven by messages</span><span class="file">JS</span></summary>
               <div class="code-meta">
@@ -266,11 +266,11 @@ refresh(delay = 2500) {
           <div class="task-body">
             <p class="task-label" data-fr="Carte · Packs PopTracker">Map · PopTracker packs</p>
             <h3 data-fr="Une carte en direct">A live map</h3>
-            <p data-fr="Le serveur lit les <strong>packs PopTracker</strong> (cartes, lieux, positions) et les croise avec la logique : chaque point prend sa couleur — à faire, en partie, pas encore faisable, fait, hint ici. Il retrouve aussi à quelle carte appartient chaque check, pour qu'une zone soit comptée une seule fois.">The server reads <strong>PopTracker packs</strong> (maps, locations, positions) and crosses them with the logic: each dot gets its colour — to do, partly, not doable yet, done, hint here. It also works out which map each check belongs to, so a zone is counted only once.</p>
+            <p data-fr="Le serveur lit les <strong>packs PopTracker</strong> (cartes, lieux, positions) et les croise avec la logique : chaque point prend sa couleur (à faire, en partie fait, pas encore faisable, fait, hint ici). Il retrouve aussi à quelle carte appartient chaque check, pour qu'une zone ne soit comptée qu'une fois.">The server reads <strong>PopTracker packs</strong> (maps, locations, positions) and crosses them with the logic, so each dot gets its color: to do, partly done, not doable yet, done, or hint here. It also works out which map each check belongs to, so a zone is only counted once.</p>
             <ul>
-              <li data-fr="<strong>Suit le joueur</strong> : la carte change toute seule quand il change de lieu"><strong>Follows the player</strong>: the map switches by itself when they move</li>
+              <li data-fr="<strong>Suit le joueur</strong> : la carte change toute seule quand il change de lieu"><strong>Follows the player</strong>: the map switches on its own when they change location</li>
               <li data-fr="<strong>Zoom</strong> à la molette, déplacement à la souris, plein écran à colonnes fixes"><strong>Zoom</strong> with the wheel, drag to pan, full screen with fixed columns</li>
-              <li data-fr="<strong>Console</strong> en direct : items reçus mis en avant, couleur par type d'item et par joueur"><strong>Live console</strong>: received items highlighted, colour per item type and per player</li>
+              <li data-fr="<strong>Console</strong> en direct : items reçus mis en avant, avec une couleur par type d'item et par joueur"><strong>Live console</strong>: received items stand out, colored by item type and by player</li>
             </ul>
           </div>
         </div>
@@ -283,8 +283,8 @@ refresh(delay = 2500) {
           <div class="task-body">
             <p class="task-label" data-fr="UX · Sans spoil">UX · No spoilers</p>
             <h3 data-fr="Ce qui manque, jamais où c'est">What's missing, never where it is</h3>
-            <p data-fr="Au survol d'un point, une bulle liste les checks du lieu et, pour ceux qui sont bloqués, <strong>l'item qui manque</strong> (« missing: Earth Badge »). C'est l'information utile pour jouer, sans gâcher la surprise.">Hovering a dot lists the place's checks and, for the blocked ones, <strong>the missing item</strong> (“missing: Earth Badge”). It's the information you need to play, without spoiling the surprise.</p>
-            <p data-fr="Le même principe guide toute l'appli : elle peut dire ce qu'il te faut, ce qu'un item a débloqué, ou qu'un ami attend un item de ton monde ; elle ne dit jamais ce que contient un check.">The same principle guides the whole app: it can say what you need, what an item unlocked, or that a friend is waiting for an item from your world; it never says what a check holds.</p>
+            <p data-fr="Au survol d'un point, une bulle liste les checks du lieu et, pour ceux qui sont bloqués, <strong>l'item qui manque</strong> (« missing: Earth Badge »). C'est l'information utile pour jouer, sans gâcher la surprise.">Hovering over a dot lists the checks at that location and, for the blocked ones, <strong>the missing item</strong> (“missing: Earth Badge”). That's the information needed to play, without spoiling anything.</p>
+            <p data-fr="Toute l'appli suit la même règle : elle peut dire ce qu'il faut à un joueur, ce qu'un item a débloqué, ou qu'un ami attend un item du monde de ce joueur, mais jamais ce que contient un check.">The whole app follows the same rule: it can say what a player needs, what an item unlocked, or that a friend is waiting for an item from that player's world, but never what a check contains.</p>
           </div>
         </div>
 
@@ -295,10 +295,10 @@ refresh(delay = 2500) {
           </div>
           <div class="task-body">
             <p class="task-label" data-fr="Multijoueur · Alertes">Multiplayer · Alerts</p>
-            <h3 data-fr="Jouer ensemble, pas chacun de son côté">Playing together, not side by side</h3>
-            <p data-fr="Le protocole du jeu ne donne que le statut des autres joueurs. En lisant la <strong>page de suivi publique</strong> de la room, l'appli affiche la progression de chacun, une fois par minute au plus.">The game protocol only gives the other players' status. By reading the room's <strong>public tracker page</strong>, the app shows everyone's progress, at most once a minute.</p>
+            <h3 data-fr="Suivre toute la room">Following the whole room</h3>
+            <p data-fr="Le protocole du jeu ne donne que le statut des autres joueurs. En lisant la <strong>page de suivi publique</strong> de la room, l'appli affiche la progression de chacun, rafraîchie au plus une fois par minute.">The game protocol only provides the other players' status. By reading the room's <strong>public tracker page</strong>, the app shows everyone's progress, refreshed at most once a minute.</p>
             <ul>
-              <li data-fr="<strong>Alertes</strong> : item de progression reçu, plus rien de faisable, un ami attend un item de ton monde, assez de points pour un hint"><strong>Alerts</strong>: progression item received, nothing doable left, a friend waits for an item from your world, enough points for a hint</li>
+              <li data-fr="<strong>Alertes</strong> : item de progression reçu, plus rien de faisable, un ami qui attend un item de mon monde, assez de points pour un hint"><strong>Alerts</strong>: progression item received, nothing left to do, a friend waiting for an item from my world, enough points for a hint</li>
               <li data-fr="<strong>« Je suis bloqué »</strong> : un clic prévient la room et Discord, avec l'item qui débloquerait le plus"><strong>“I'm stuck”</strong>: one click tells the room and Discord, with the item that would unlock the most</li>
               <li data-fr="<strong>Écran</strong> : le live Discord d'un ami affiché à côté de la carte, capturé par le serveur"><strong>Screen</strong>: a friend's Discord stream shown next to the map, captured by the server</li>
             </ul>
@@ -313,7 +313,7 @@ refresh(delay = 2500) {
           <div class="task-body">
             <p class="task-label" data-fr="Fin de partie">Endgame</p>
             <h3 data-fr="Les derniers checks">The last checks</h3>
-            <p data-fr="Quand il reste peu de checks, la vue d'ensemble bascule en <strong>mode fin de partie</strong> : tous les checks restants, les faisables d'abord, chacun avec ce qu'il lui faut, et en tête les items qui débloqueraient le plus le reste.">When few checks are left, the overview switches to <strong>endgame mode</strong>: every remaining check, doable ones first, each with what it needs, and at the top the items that would unlock most of the rest.</p>
+            <p data-fr="Quand il reste peu de checks, la vue d'ensemble passe en <strong>mode fin de partie</strong> : tous les checks restants, les faisables d'abord, chacun avec ce qu'il lui faut, et en tête les items qui débloqueraient le plus de choses.">When only a few checks are left, the overview switches to <strong>endgame mode</strong>: every remaining check, doable ones first, each with what it needs, and at the top the items that would unlock the most.</p>
           </div>
         </div>
 
@@ -321,8 +321,8 @@ refresh(delay = 2500) {
         <div class="task">
           <div class="task-body" style="grid-column:1 / -1">
             <p class="task-label" data-fr="Sécurité · Audit">Security · Audit</p>
-            <h3 data-fr="Un outil local qui reste local">A local tool that stays local</h3>
-            <p data-fr="En auditant l'appli, j'ai trouvé une vraie faille : par « <strong>DNS rebinding</strong> », n'importe quel site ouvert dans le navigateur pouvait se faire passer pour le tracker et lire l'état des parties, la clé du téléphone, voire l'image des fenêtres capturées. Je l'ai prouvée, corrigée, puis couverte par des tests automatiques.">While auditing the app, I found a real vulnerability: through “<strong>DNS rebinding</strong>”, any website open in the browser could pose as the tracker and read the game state, the phone key, even the image of captured windows. I proved it, fixed it, then covered it with automated tests.</p>
+            <h3 data-fr="Protéger un outil local">Protecting a local tool</h3>
+            <p data-fr="En auditant l'appli, j'ai trouvé une vraie faille : par « <strong>DNS rebinding</strong> », n'importe quel site ouvert dans le navigateur pouvait se faire passer pour le tracker et lire l'état des parties, la clé du téléphone, voire l'image des fenêtres capturées. Je l'ai démontrée, corrigée, puis couverte par des tests automatiques.">While auditing the app, I found an actual vulnerability: through “<strong>DNS rebinding</strong>”, any website open in the browser could pretend to be the tracker and read the game state, the phone key, and even images of the captured windows. I proved it, fixed it and covered it with automated tests.</p>
             <details class="code-block">
               <summary><span data-fr="Voir le code · security.mjs + ses tests">See the code · security.mjs + its tests</span><span class="file">JS</span></summary>
               <div class="code-meta">
@@ -368,7 +368,7 @@ test("other sites cannot use the API", () =&gt; {
         <h2 data-fr="Toute la room dans une seule appli">The whole room in one app</h2>
       </div>
 
-      <p data-fr="Au-delà de la carte, l'appli accompagne tout le reste d'une partie : choisir quoi lancer, parler à la room, savoir ce qu'on a reçu — et même choisir son prochain jeu.">Beyond the map, the app supports everything else in a session: choosing what to launch, talking to the room, knowing what you received — and even picking your next game.</p>
+      <p data-fr="L'appli couvre aussi le reste d'une partie : choisir quel jeu lancer, parler à la room, voir ce qu'on a reçu, et même choisir son prochain jeu.">The app also covers the rest of a session: choosing which game to launch, talking to the room, seeing what came in, and even picking the next game.</p>
 
       <div class="sys-tasks">
 
@@ -380,11 +380,11 @@ test("other sites cannot use the API", () =&gt; {
           <div class="task-body">
             <p class="task-label" data-fr="Multi-jeux · Temps de jeu">Multi-game · Play time</p>
             <h3 data-fr="Tous mes jeux d'un coup d'œil">All my games at a glance</h3>
-            <p data-fr="Quand on joue plusieurs slots dans la même partie, ils sont <strong>regroupés par room</strong>, et l'appli dit lequel lancer maintenant : celui où d'autres joueurs t'attendent, où tu as reçu du nouveau, ou qui touche à sa fin.">When you play several slots in the same multiworld, they are <strong>grouped by room</strong>, and the app tells you which one to launch now: the one where other players are waiting for you, where you received something new, or that is close to the end.</p>
+            <p data-fr="Quand je joue plusieurs slots dans la même partie, ils sont <strong>regroupés par room</strong>, et l'appli me dit lequel lancer maintenant : celui où d'autres joueurs m'attendent, celui où j'ai reçu du nouveau, ou celui qui touche à sa fin.">When I play several slots in the same multiworld, they're <strong>grouped by room</strong>, and the app tells me which one to launch now: the one where other players are waiting on me, the one where something new came in, or the one that's close to the end.</p>
             <ul>
               <li data-fr="<strong>Temps de jeu</strong> par jeu, mesuré à partir des connexions du client et des checks"><strong>Play time</strong> per game, measured from the game client's connections and the checks</li>
-              <li data-fr="<strong>Jaquettes</strong> récupérées automatiquement sur Steam, sinon sur Wikipédia"><strong>Cover art</strong> fetched automatically from Steam, else from Wikipedia</li>
-              <li data-fr="<strong>Pause</strong> d'une run : la connexion se coupe et la room peut s'endormir"><strong>Pause</strong> a run: the connection closes and the room can go to sleep</li>
+              <li data-fr="<strong>Jaquettes</strong> récupérées automatiquement sur Steam, sinon sur Wikipédia"><strong>Cover art</strong> fetched automatically from Steam, or from Wikipedia as a fallback</li>
+              <li data-fr="<strong>Pause</strong> d'une run : la connexion se coupe et la room peut se mettre en veille"><strong>Pause</strong> a run: the connection closes and the room can go to sleep</li>
             </ul>
           </div>
         </div>
@@ -397,7 +397,7 @@ test("other sites cannot use the API", () =&gt; {
           <div class="task-body">
             <p class="task-label" data-fr="Conseil · Données">Advice · Data</p>
             <h3 data-fr="Quel jeu prendre pour la prochaine partie">Which game to pick next</h3>
-            <p data-fr="Avant même de lancer une partie, l'appli conseille un jeu (ou un lot de 2–3 jeux) dont la <strong>durée</strong> et le <strong>nombre de checks</strong> collent à ceux des autres joueurs, d'un genre différent, et assez ouvert au départ si leurs jeux démarrent fermés.">Even before a multiworld starts, the app suggests a game (or a bundle of 2–3 games) whose <strong>length</strong> and <strong>number of checks</strong> match the other players', of a different genre, and open enough early on if their games start closed.</p>
+            <p data-fr="Avant même de lancer une partie, l'appli conseille un jeu (ou un lot de 2 ou 3 jeux) dont la <strong>durée</strong> et le <strong>nombre de checks</strong> collent à ceux des autres joueurs, d'un genre différent, et assez ouvert au départ si leurs jeux démarrent fermés.">Before a multiworld even starts, the app suggests a game (or a bundle of 2 or 3 games) whose <strong>length</strong> and <strong>number of checks</strong> match the other players' games, from a different genre, and open enough early on if their games start out closed.</p>
             <p data-fr="Le nombre de checks n'est pas deviné : l'appli <strong>génère une vraie partie</strong> à un joueur avec chaque apworld installé et compte les items placés. Elle croise aussi la <strong>liste communautaire</strong> d'environ 880 jeux Archipelago.">The number of checks isn't guessed: the app <strong>generates a real one-player game</strong> with each installed apworld and counts the placed items. It also cross-references the <strong>community list</strong> of about 880 Archipelago games.</p>
           </div>
         </div>
@@ -421,8 +421,8 @@ test("other sites cannot use the API", () =&gt; {
           </div>
           <div class="task-body">
             <p class="task-label" data-fr="Items · Lisibilité">Items · Readability</p>
-            <h3 data-fr="Une couleur par type d'item">A colour per item type</h3>
-            <p data-fr="Partout dans l'appli, un item porte la couleur de son <strong>type Archipelago</strong> (progression, utile, filler, piège), la même pour tous les jeux de la room ; chaque joueur garde aussi sa propre couleur. Au survol, l'appli dit combien de checks étaient <strong>coincés derrière</strong> un item.">Everywhere in the app, an item wears the colour of its <strong>Archipelago type</strong> (progression, useful, filler, trap), the same for every game in the room; each player keeps their own colour too. On hover, the app tells how many checks were <strong>stuck behind</strong> an item.</p>
+            <h3 data-fr="Une couleur par type d'item">A color per item type</h3>
+            <p data-fr="Partout dans l'appli, un item prend la couleur de son <strong>type Archipelago</strong> (progression, utile, filler, piège), la même pour tous les jeux de la room ; chaque joueur garde aussi sa propre couleur. Au survol, l'appli indique combien de checks étaient <strong>coincés derrière</strong> un item.">Throughout the app, an item takes the color of its <strong>Archipelago type</strong> (progression, useful, filler, trap), the same in every game in the room, and each player keeps their own color as well. On hover, the app shows how many checks were <strong>stuck behind</strong> an item.</p>
           </div>
         </div>
 
@@ -435,18 +435,17 @@ test("other sites cannot use the API", () =&gt; {
     <div class="wrap">
       <div class="section-head">
         <span class="section-num">05</span>
-        <h2 data-fr="Ta session, partout">Your session, everywhere</h2>
+        <h2 data-fr="Les autres fonctions">Other features</h2>
       </div>
 
-      <p data-fr="Le reste des fonctions, en images.">The rest of the features, in pictures.</p>
 
       <div class="seg-shots">
         <figure><div class="shot"><img loading="lazy" src="assets/IsleCompass/session.webp" alt="Last session and progress chart"></div><figcaption><b data-fr="Objectifs de session">Session goals</b><span data-fr="Objectif de checks, heure d'arrêt avec alerte, et courbe de progression.">Check goal, stop time with an alert, and progress chart.</span></figcaption></figure>
         <figure><div class="shot"><img loading="lazy" src="assets/IsleCompass/recap.webp" alt="Exported recap page"></div><figcaption><b data-fr="Récap à partager">Shareable recap</b><span data-fr="Une page HTML autonome : chiffres, graphique, items de progression reçus.">A self-contained HTML page: numbers, chart, progression items received.</span></figcaption></figure>
         <figure><div class="shot"><img loading="lazy" src="assets/IsleCompass/phone.webp" alt="The tracker on a phone"></div><figcaption><b data-fr="Sur le téléphone">On the phone</b><span data-fr="Par le Wi-Fi, avec une clé secrète, en lecture seule par défaut.">Over Wi-Fi, with a secret key, read-only by default.</span></figcaption></figure>
-        <figure><div class="shot"><img loading="lazy" src="assets/IsleCompass/screen.webp" alt="The Screen panel: a window of the PC or a video next to the map"></div><figcaption><b data-fr="Écran">Screen</b><span data-fr="Une fenêtre du PC (le live Discord d'un ami) ou une vidéo YouTube / Twitch à côté de la carte.">A window of the PC (a friend's Discord stream) or a YouTube / Twitch video next to the map.</span></figcaption></figure>
-        <figure><div class="shot"><img loading="lazy" src="assets/IsleCompass/options.webp" alt="Options: language, theme, text size, tabs and windows"></div><figcaption><b data-fr="À ta façon">Your way</b><span data-fr="Langue, thème, taille du texte, onglets et fenêtres à afficher.">Language, theme, text size, which tabs and windows to show.</span></figcaption></figure>
-        <figure><div class="shot"><img loading="lazy" src="assets/IsleCompass/nomap.webp" alt="A game without a map: key items and tracker links"></div><figcaption><b data-fr="Jeux sans carte">Games without a map</b><span data-fr="Les items clés reçus et attendus, et le tracker indiqué par la liste communautaire.">Key items received and awaited, and the tracker given by the community list.</span></figcaption></figure>
+        <figure><div class="shot"><img loading="lazy" src="assets/IsleCompass/screen.webp" alt="The Screen panel: a window of the PC or a video next to the map"></div><figcaption><b data-fr="Écran">Screen</b><span data-fr="Une fenêtre du PC (le live Discord d'un ami) ou une vidéo YouTube / Twitch à côté de la carte.">A window from the PC (a friend's Discord stream) or a YouTube / Twitch video next to the map.</span></figcaption></figure>
+        <figure><div class="shot"><img loading="lazy" src="assets/IsleCompass/options.webp" alt="Options: language, theme, text size, tabs and windows"></div><figcaption><b>Options</b><span data-fr="Langue, thème, taille du texte, onglets et fenêtres à afficher.">Language, theme, text size, which tabs and windows to show.</span></figcaption></figure>
+        <figure><div class="shot"><img loading="lazy" src="assets/IsleCompass/nomap.webp" alt="A game without a map: key items and tracker links"></div><figcaption><b data-fr="Jeux sans carte">Games without a map</b><span data-fr="Les items clés reçus et attendus, et le tracker indiqué par la liste communautaire.">Key items received and awaited, and the tracker listed for it in the community list.</span></figcaption></figure>
       </div>
     </div>
   </section>
@@ -459,23 +458,23 @@ test("other sites cannot use the API", () =&gt; {
         <h2 data-fr="Choix techniques">Engineering choices</h2>
       </div>
 
-      <p data-fr="Quelques décisions qui ont guidé le projet, et ce qu'elles m'ont appris.">A few decisions that shaped the project, and what they taught me.</p>
+      <p data-fr="Les principales décisions qui ont guidé le projet.">The main decisions behind the project.</p>
 
       <div class="systems">
         <div class="system">
           <span class="sys-tag" data-fr="Règle de design">Design rule</span>
           <h4 data-fr="Jamais de spoil">Never a spoiler</h4>
-          <p data-fr="Chaque écran a été pensé pour aider sans dévoiler : les besoins, oui ; le contenu des checks, jamais.">Every screen was designed to help without revealing: needs, yes; what checks hold, never.</p>
+          <p data-fr="Chaque écran a été pensé pour aider sans rien dévoiler : les besoins, oui ; le contenu des checks, jamais.">Every screen is designed to help without revealing anything: needs, yes; what checks contain, never.</p>
         </div>
         <div class="system">
           <span class="sys-tag" data-fr="Réseau">Network</span>
           <h4 data-fr="Lecture seule">Read-only</h4>
-          <p data-fr="Le tracker se connecte comme simple observateur : il n'envoie aucun check et ne peut pas abîmer une partie.">The tracker connects as a mere observer: it sends no check and cannot harm a game.</p>
+          <p data-fr="Le tracker se connecte en simple observateur : il n'envoie aucun check et ne peut pas abîmer une partie.">The tracker connects as an observer only: it sends no checks and can't damage a game.</p>
         </div>
         <div class="system">
           <span class="sys-tag" data-fr="Architecture">Architecture</span>
           <h4 data-fr="Zéro dépendance">Zero dependencies</h4>
-          <p data-fr="Node.js seul, sans npm ni étape de build : un ami lance <code>start.bat</code> et c'est parti.">Node.js only, no npm packages nor build step: a friend runs <code>start.bat</code> and that's it.</p>
+          <p data-fr="Node.js seul, sans npm ni étape de build : un ami lance <code>start.bat</code> et c'est parti.">Node.js only, with no npm packages and no build step: a friend runs <code>start.bat</code> and that's it.</p>
         </div>
         <div class="system">
           <span class="sys-tag" data-fr="Temps réel">Real-time</span>
@@ -485,12 +484,12 @@ test("other sites cannot use the API", () =&gt; {
         <div class="system">
           <span class="sys-tag" data-fr="Mobile">Mobile</span>
           <h4 data-fr="Téléphone en lecture seule">Read-only phone</h4>
-          <p data-fr="Accès par Wi-Fi avec une clé secrète ; par défaut, le téléphone regarde mais ne peut rien envoyer à la room.">Wi-Fi access with a secret key; by default, the phone can look but cannot send anything to the room.</p>
+          <p data-fr="Accès par Wi-Fi avec une clé secrète ; par défaut, le téléphone regarde mais ne peut rien envoyer à la room.">Wi-Fi access with a secret key; by default, the phone can watch but can't send anything to the room.</p>
         </div>
         <div class="system">
           <span class="sys-tag" data-fr="Qualité">Quality</span>
           <h4 data-fr="Refactor &amp; tests">Refactor &amp; tests</h4>
-          <p data-fr="Un fichier de 1 900 lignes découpé en 12 modules, le code mort supprimé, et des tests automatiques sur la sécurité et la traduction.">A 1,900-line file split into 12 modules, dead code removed, and automated tests on security and translation.</p>
+          <p data-fr="Un fichier de 1 900 lignes découpé en 12 modules, le code mort supprimé, et des tests automatiques sur la sécurité et la traduction.">A 1,900-line file split into 12 modules, dead code removed, and automated tests for security and translation.</p>
         </div>
       </div>
     </div>
@@ -501,7 +500,7 @@ test("other sites cannot use the API", () =&gt; {
     <div class="wrap">
       <div class="cta">
         <h2 data-fr="Envie d'en savoir plus ?">Want to know more?</h2>
-        <p data-fr="C'est un outil personnel, utilisé pendant nos parties entre amis. Je vous le montre volontiers en démo.">It's a personal tool, used during our sessions with friends. I'd be happy to show it to you in a demo.</p>
+        <p data-fr="C'est un outil personnel, utilisé pendant nos parties entre amis. Je vous en ferai volontiers une démo.">It's a personal tool, used during our sessions with friends. I'd be glad to give you a demo.</p>
         <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap">
           <a href="index.html#contact" class="btn btn-primary" data-fr="Me contacter">Contact me</a>
           <a href="index.html#work" class="btn btn-ghost" data-fr="Autres projets">Other projects</a>

@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Family Gambit — Case Study · Baptiste Moreau</title>
-<meta name="description" content="Case study: Family Gambit — a game by Baptiste Moreau." />
+<title>Family Gambit · Case Study · Baptiste Moreau</title>
+<meta name="description" content="Case study of Family Gambit, a WarioWare-like made in Godot during a game jam." />
 
 <!-- Favicon (inline accent square, no file needed) -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234C82F0'/%3E%3C/svg%3E" />
 
 <!-- Social preview (Open Graph / Twitter) -->
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Family Gambit — Case Study · Baptiste Moreau" />
-<meta property="og:description" content="Family Gambit — a game by Baptiste Moreau." />
+<meta property="og:title" content="Family Gambit · Case Study · Baptiste Moreau" />
+<meta property="og:description" content="Family Gambit, a WarioWare-like made in Godot during a game jam." />
 <meta property="og:image" content="https://baptistemoreau.games/assets/og/family-gambit.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="627" />
@@ -59,7 +59,7 @@
       <p class="role-line" data-fr="Programmeur · Game Designer">Game Programmer · Game Designer</p>
 
       <div class="lead">
-        <p data-fr="Un <strong>WarioWare-like</strong> où tu enchaînes des épreuves pour tenter de ne pas être déshérité.">A <strong>WarioWare-like</strong> of quick trials where you try not to get disinherited.</p>
+        <p data-fr="Un <strong>WarioWare-like</strong> où le joueur enchaîne des épreuves rapides pour éviter d'être déshérité.">A <strong>WarioWare-like</strong> where the player rushes through quick trials to avoid being disinherited.</p>
         <p data-fr="Réalisé pendant une <strong>game jam</strong>.">Made during a <strong>game jam</strong>.</p>
       </div>
 
@@ -83,8 +83,8 @@
         <h2 data-fr="Le concept">The concept</h2>
       </div>
 
-      <p data-fr="<strong>Game Jam Godot</strong>. Un objectif : créer la maquette d'un <strong>WarioWare</strong>."><strong>Godot game jam</strong>. One goal: build a mockup of a <strong>WarioWare</strong>.</p>
-      <p data-fr="Nous avons choisi des <strong>épreuves du quotidien</strong>, banales en apparence mais au <strong>risque social démesuré</strong> : le joueur y met en jeu sa <strong>réputation</strong>… sous peine de perdre son <strong>héritage</strong> !">We chose <strong>everyday trials</strong>, mundane on the surface but with a <strong>staggering social risk</strong>: the player puts their <strong>reputation</strong> on the line… on pain of losing their <strong>inheritance</strong>!</p>
+      <p data-fr="<strong>Game jam Godot</strong>, avec un objectif : créer la maquette d'un <strong>WarioWare</strong>."><strong>Godot game jam</strong>, with one goal: build a prototype of a <strong>WarioWare</strong>-style game.</p>
+      <p data-fr="Nous avons choisi des <strong>épreuves du quotidien</strong>, banales en apparence mais au <strong>risque social démesuré</strong> : le joueur y joue sa <strong>réputation</strong>, et un échec lui coûte son <strong>héritage</strong>.">We chose <strong>everyday trials</strong> that look trivial but carry a <strong>huge social risk</strong>: the player puts their <strong>reputation</strong> on the line, and failing costs them their <strong>inheritance</strong>.</p>
 
       <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:24px">
         <img src="assets/FamillyGambit/heritage1.png" alt="Héritage" style="width:100%; border:1px solid var(--line); border-radius:12px; background:var(--surface-2)" />
@@ -107,13 +107,7 @@
         <div class="task-body">
           <p class="task-label" data-fr="Système · Boucle de jeu">System · Game loop</p>
           <h3 data-fr="La boucle de jeu">The game loop</h3>
-          <p data-fr="Inspiré des <strong>WarioWare</strong>, le jeu enchaîne <strong>trois mini-jeux tirés au hasard</strong>. Le joueur dispose de <strong>cinq secondes</strong> pour réussir chaque épreuve : s'il y parvient, il passe à la suivante ; s'il échoue, il <strong>perd une vie</strong> — symbolisée par un parent qui le <strong>déshérite</strong>. Au fil de la partie, le <strong>chronomètre s'accélère</strong> et les secondes défilent de plus en plus vite.">Inspired by <strong>WarioWare</strong>, the game strings together <strong>three randomly drawn mini-games</strong>. The player has <strong>five seconds</strong> to clear each trial: succeed and you move on to the next; fail and you <strong>lose a life</strong> — symbolised by a parent who <strong>disinherits</strong> you. As the run goes on, the <strong>timer speeds up</strong> and the seconds tick by faster and faster.</p>
-          <ul>
-            <li data-fr="Trois mini-jeux tirés <strong>aléatoirement</strong> et enchaînés à la suite">Three mini-games drawn <strong>at random</strong> and chained one after another</li>
-            <li data-fr="<strong>5 secondes</strong> par épreuve — réussite : on passe au mini-jeu suivant ; échec : le joueur perd une vie"><strong>5 seconds</strong> per trial — success: on to the next mini-game; failure: the player loses a life</li>
-            <li class="warn" data-fr="Chaque vie perdue est <strong>symbolisée par un parent qui déshérite</strong> le joueur">Each lost life is <strong>symbolised by a parent disinheriting</strong> the player</li>
-            <li data-fr="Le <strong>chronomètre s'accélère</strong> au fil de la partie : les secondes défilent de plus en plus vite">The <strong>timer accelerates</strong> as the run goes on: the seconds tick by faster and faster</li>
-          </ul>
+          <p data-fr="Comme dans <strong>WarioWare</strong>, le jeu enchaîne <strong>trois mini-jeux tirés au hasard</strong>. Le joueur dispose de <strong>cinq secondes</strong> pour réussir chaque épreuve : s'il y parvient, il passe à la suivante ; s'il échoue, il <strong>perd une vie</strong>, représentée par un parent qui le <strong>déshérite</strong>. Au fil de la partie, le <strong>chronomètre s'accélère</strong> et les secondes défilent de plus en plus vite.">As in <strong>WarioWare</strong>, the game chains <strong>three randomly picked mini-games</strong>. The player has <strong>five seconds</strong> to clear each one: a success moves them on to the next, a failure costs them a <strong>life</strong>, shown as a parent who <strong>disinherits</strong> them. As the run goes on, the <strong>timer speeds up</strong> and the seconds go by faster and faster.</p>
         </div>
       </div>
     </div>
@@ -127,7 +121,7 @@
         <h2 data-fr="Les mini-jeux">The mini-games</h2>
       </div>
 
-      <p data-fr="Trois épreuves rapides façon WarioWare — chacune sa micro-mécanique.">Three quick trials, WarioWare-style — each with its own micro-mechanic.</p>
+      <p data-fr="Trois épreuves rapides façon WarioWare, chacune avec sa propre petite mécanique.">Three quick WarioWare-style trials, each with its own small mechanic.</p>
 
       <!-- ── MINI-GAME 1 ── -->
       <div class="task">
@@ -137,10 +131,10 @@
         <div class="task-body">
           <p class="task-label" data-fr="Mini-jeu · 01">Mini-game · 01</p>
           <h3 data-fr="La boutonneuse">Pimple Popper</h3>
-          <p data-fr="Le joueur doit appuyer rapidement sur les <strong>boutons</strong> de la jeune fille pour les faire <strong>exploser à temps</strong> — histoire d'être prête pour la <strong>photo de classe</strong> !">The player has to tap the girl's <strong>pimples</strong> fast to <strong>pop them in time</strong> — so she's ready for the <strong>class photo</strong>!</p>
+          <p data-fr="Le joueur doit appuyer rapidement sur les <strong>boutons</strong> de la jeune fille pour les faire <strong>éclater à temps</strong>, avant la <strong>photo de classe</strong>.">The player has to tap the girl's <strong>pimples</strong> quickly to <strong>pop them in time</strong> for the <strong>class photo</strong>.</p>
           <ul>
-            <li data-fr="Mécanique de tapotement rapide, contre la montre">Fast tapping mechanic, against the clock</li>
-            <li class="warn" data-fr="Échec punitif : toute la classe se moque d'elle et sa famille la déshérite">Punishing failure: the whole class laughs at her and her family disinherits her</li>
+            <li data-fr="Tapotement rapide, contre la montre">Fast tapping against the clock</li>
+            <li class="warn" data-fr="Échec punitif : toute la classe se moque d'elle et sa famille la déshérite">Harsh failure: the whole class laughs at her and her family disinherits her</li>
           </ul>
         </div>
       </div>
@@ -155,7 +149,7 @@
           <h3 data-fr="Le mariage">The Wedding</h3>
           <p data-fr="Le joueur doit <strong>attraper la main du marié</strong> et la guider jusqu'à celle de la <strong>mariée</strong> pour lui <strong>passer la bague au doigt</strong>.">The player has to <strong>grab the groom's hand</strong> and guide it over to the <strong>bride's</strong> so he can <strong>slip the ring onto her finger</strong>.</p>
           <ul>
-            <li data-fr="Mécanique de préhension et de déplacement (drag) tout en précision">Grab-and-drag mechanic built on precision</li>
+            <li data-fr="Mécanique de saisie et de glisser-déposer qui demande de la précision">Grab-and-drag mechanic that takes precision</li>
             <li class="warn" data-fr="Échec : la mariée refuse le mariage et la famille le déshérite">Failure: the bride calls off the wedding and the family disinherits him</li>
           </ul>
         </div>
@@ -169,10 +163,10 @@
         <div class="task-body">
           <p class="task-label" data-fr="Mini-jeu · 03">Mini-game · 03</p>
           <h3 data-fr="Contrôle de français">French Test</h3>
-          <p data-fr="Le joueur doit répondre au questionnaire en <strong>associant la bonne réponse à la suite de la question</strong>.">The player has to complete the quiz by <strong>matching the right answer to the sentence to finish</strong>.</p>
+          <p data-fr="Le joueur doit compléter le questionnaire en <strong>associant chaque début de phrase à la bonne fin</strong>.">The player completes the quiz by <strong>matching each sentence beginning to its correct ending</strong>.</p>
           <ul>
-            <li data-fr="Mécanique d'association : relier la question à la bonne réponse">Matching mechanic: connect each prompt to the right answer</li>
-            <li class="warn" data-fr="Échec : mauvais résultat au contrôle et la famille le déshérite">Failure: a bad grade on the test and the family disinherits him</li>
+            <li data-fr="Mécanique d'association : relier chaque début de phrase à la bonne fin">Matching mechanic: link each sentence start to its ending</li>
+            <li class="warn" data-fr="Échec : une mauvaise note au contrôle, et la famille le déshérite">Failure: a bad grade on the test, and the family disinherits him</li>
           </ul>
         </div>
       </div>
@@ -190,12 +184,7 @@
       <!-- ── SCENE CHANGE ── -->
       <div class="task" style="grid-template-columns:1fr">
         <div class="task-body">
-          <p data-fr="Une <strong>scène de fond</strong> reste chargée en permanence : elle porte toutes les <strong>données de la partie</strong> — vies restantes, mini-jeu en cours, rounds gagnés et vitesse de jeu. Chaque mini-jeu est en réalité une <strong>scène chargée par-dessus</strong>, qui lit ces données à son lancement et renvoie son résultat à la fin.">A <strong>background scene</strong> stays loaded at all times: it carries all the <strong>game data</strong> — remaining lives, current mini-game, rounds won and game speed. Each mini-game is actually a <strong>scene loaded on top</strong> that reads this data when it starts and returns its result when it ends.</p>
-          <ul>
-            <li data-fr="<strong>Scène de fond persistante</strong> : centralise les données globales (vies, mini-jeu en cours, rounds gagnés, vitesse de jeu)"><strong>Persistent background scene</strong>: holds the global data (lives, current mini-game, rounds won, game speed)</li>
-            <li data-fr="Chaque mini-jeu est une <strong>scène superposée</strong>, chargée puis déchargée par-dessus la scène de fond">Each mini-game is an <strong>overlaid scene</strong>, loaded then unloaded on top of the background scene</li>
-            <li data-fr="Les deux scènes <strong>communiquent</strong> à l'entrée (lecture des données) et à la sortie (résultat renvoyé) du mini-jeu">The two scenes <strong>communicate</strong> on entry (reading the data) and on exit (returning the result) of the mini-game</li>
-          </ul>
+          <p data-fr="Une <strong>scène de fond</strong> reste chargée en permanence et porte toutes les <strong>données de la partie</strong> : vies restantes, mini-jeu en cours, manches gagnées et vitesse de jeu. Chaque mini-jeu est une <strong>scène chargée par-dessus</strong>, qui lit ces données à son lancement et renvoie son résultat à la fin.">A <strong>background scene</strong> stays loaded the whole time and holds all the <strong>game data</strong>: remaining lives, current mini-game, rounds won and game speed. Each mini-game is a <strong>scene loaded on top of it</strong> that reads this data when it starts and sends back its result when it ends.</p>
         </div>
       </div>
     </div>
@@ -217,12 +206,7 @@
         <div class="task-body">
           <p class="task-label" data-fr="Game Design">Game Design</p>
           <h3 data-fr="Intentions de game design">Game design intentions</h3>
-          <p data-fr="Nous voulions vraiment assumer le principe du <strong>WarioWare-like</strong> : des mini-jeux <strong>très simples</strong>, expédiés en quelques secondes et volontairement <strong>ridicules</strong>. Pour renforcer le stress propre au genre, nous les avons bâtis sur les <strong>petites actions du quotidien</strong> les plus <strong>anxiogènes</strong> pour le commun des mortels.">We really wanted to lean into the <strong>WarioWare-like</strong> principle: <strong>dead-simple</strong> mini-games, cleared in a few seconds and deliberately <strong>absurd</strong>. To amplify the stress the genre is built on, we based them on the most <strong>nerve-racking little everyday actions</strong> anyone can relate to.</p>
-          <ul>
-            <li data-fr="Assumer le format <strong>WarioWare</strong> : des mini-jeux ultra-simples, compris et bouclés en un instant">Leaning into the <strong>WarioWare</strong> format: ultra-simple mini-games, understood and cleared in an instant</li>
-            <li data-fr="Un ton volontairement <strong>ridicule et exagéré</strong>">A deliberately <strong>ridiculous, over-the-top</strong> tone</li>
-            <li data-fr="Des <strong>situations du quotidien</strong> parmi les plus stressantes, pour épouser la tension du genre">The most stressful <strong>everyday situations</strong>, to match the tension of the genre</li>
-          </ul>
+          <p data-fr="Nous voulions assumer pleinement le principe du <strong>WarioWare-like</strong> : des mini-jeux <strong>très simples</strong>, expédiés en quelques secondes et volontairement <strong>ridicules</strong>. Pour renforcer le stress propre au genre, nous les avons construits autour des <strong>petites actions du quotidien</strong> les plus <strong>angoissantes</strong> pour le commun des mortels.">We wanted to fully commit to the <strong>WarioWare-like</strong> idea: <strong>dead-simple</strong> mini-games, over in a few seconds and deliberately <strong>absurd</strong>. To add to the stress the genre relies on, we built them around the <strong>small everyday actions</strong> that make most people <strong>anxious</strong>.</p>
         </div>
       </div>
     </div>
@@ -233,7 +217,7 @@
     <div class="wrap">
       <div class="cta">
         <h2 data-fr="Envie d'y jouer ?">Want to play it?</h2>
-        <p data-fr="Fait en game jam : quelques minutes suffisent pour sauver ton héritage.">Made during a game jam: a few minutes is all it takes to save your inheritance.</p>
+        <p data-fr="Réalisé pendant une game jam : quelques minutes suffisent pour sauver votre héritage.">Made during a game jam: a few minutes is all it takes to save your inheritance.</p>
         <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap">
           <a href="https://ploumplim.itch.io/family-gambit" target="_blank" rel="noopener" class="btn btn-primary" data-fr="Jouer / itch.io">Play / itch.io</a>
           <a href="index.html#work" class="btn btn-ghost" data-fr="Autres projets">Other projects</a>

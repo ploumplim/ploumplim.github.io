@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Blitz Ball — Case Study · Baptiste Moreau</title>
+<title>Blitz Ball · Case Study · Baptiste Moreau</title>
 <meta name="description" content="Case study: Blitz Ball, a Unity / C# versus arcade game about scoring with bounces and ball effects." />
 
 <!-- Favicon (inline accent square, no file needed) -->
@@ -11,7 +11,7 @@
 
 <!-- Social preview (Open Graph / Twitter) -->
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Blitz Ball — Case Study · Baptiste Moreau" />
+<meta property="og:title" content="Blitz Ball · Case Study · Baptiste Moreau" />
 <meta property="og:description" content="Unity / C# versus arcade game: score with bounces and ball effects." />
 <meta property="og:image" content="https://baptistemoreau.games/assets/og/blitz-ball.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -58,8 +58,8 @@
       <p class="role-line" data-fr="Programmeur Gameplay · Level Designer · Programmeur UI · Game Designer">Gameplay Programmer · Level Designer · UI Programmer · Game Designer</p>
 
       <div class="lead">
-        <p data-fr="Affronte tes amis dans une <strong>arène de foot en 1 contre 1</strong> ! Ruse : fais courber tes tirs sur les murs, ou <strong>étourdis ton adversaire</strong> en lui claquant la balle dessus pour t'ouvrir un but facile.">Take on your friends in a <strong>1-vs-1 soccer arena</strong>! Get tricky: bend your shots off the walls, or <strong>stun your opponent</strong> by slamming the ball right into them to open up an easy goal.</p>
-        <p data-fr="Frappe, dash, attire et défends ta cage dans un <strong>best-of-3</strong> rapide et compétitif, chaque manche se jouant en <strong>5 points</strong> — prends l'avantage et montre qui est le meilleur <strong>Blitzer</strong> des deux !">Hit, dash, pull and defend your net in a fast, competitive <strong>best-of-3</strong>, each round played to <strong>5 points</strong> — seize the advantage and show them who's the best <strong>Blitzer</strong> of the two of you!</p>
+        <p data-fr="Deux amis s'affrontent dans une <strong>arène de foot en 1 contre 1</strong>. On peut courber ses tirs sur les murs, ou <strong>étourdir son adversaire</strong> en lui envoyant la balle dessus pour s'ouvrir un but facile.">Two friends face off in a <strong>1v1 soccer arena</strong>. Players can bend their shots off the walls, or <strong>stun their opponent</strong> by slamming the ball into them to open up an easy goal.</p>
+        <p data-fr="Les joueurs frappent, dashent, attirent la balle et défendent leur cage dans des matchs rapides au <strong>meilleur des trois manches</strong>, chacune en <strong>5 points</strong>, pour savoir qui est le meilleur <strong>Blitzer</strong> des deux.">Players hit, dash, pull the ball and defend their goal in fast <strong>best-of-3</strong> matches, each round played to <strong>5 points</strong>, to find out which of the two is the better <strong>Blitzer</strong>.</p>
       </div>
 
       <div class="tags">
@@ -88,7 +88,7 @@
         <h2 data-fr="Sous le capot">Under the hood</h2>
       </div>
 
-      <p data-fr="Un <strong>jeu d'arcade en versus</strong> où deux joueurs s'affrontent pour marquer en faisant rebondir la balle à travers l'arène. Maîtrise les <strong>rebonds et les effets de balle</strong> pour courber tes tirs, tromper ton adversaire et marquer le but parfait.">A <strong>versus arcade game</strong> where two players fight to score by making the ball bounce across the arena. Master the <strong>bounces and ball effects</strong> to curve your shots, fool your opponent and land the perfect goal.</p>
+      <p data-fr="Un <strong>jeu d'arcade en versus</strong> où deux joueurs s'affrontent pour marquer en faisant rebondir la balle dans l'arène. Maîtriser les <strong>rebonds et les effets de balle</strong> permet de courber ses tirs et de tromper l'adversaire.">A <strong>versus arcade game</strong> where two players compete to score by bouncing the ball around the arena. Mastering the <strong>bounces and ball effects</strong> lets them curve their shots and fool the opponent.</p>
 
       <!-- ── LEVEL MANAGER ── -->
       <div class="task">
@@ -98,12 +98,12 @@
         <div class="task-body">
           <p class="task-label" data-fr="Système · Gestion de scènes">System · Scene management</p>
           <h3>Level Manager</h3>
-          <p data-fr="Pour garder des transitions de niveau propres, un unique <strong>Level Manager</strong> pilote chaque niveau depuis une configuration partagée — sans reconfiguration scène par scène.">To keep level transitions clean, a single <strong>Level Manager</strong> drives every level from one shared setup — no per-scene reconfiguration.</p>
+          <p data-fr="Pour garder des transitions de niveau propres, un seul <strong>Level Manager</strong> pilote tous les niveaux depuis une configuration commune, sans réglage scène par scène.">To keep level transitions clean, a single <strong>Level Manager</strong> runs every level from one shared setup, so no scene needs its own configuration.</p>
           <ul>
             <li data-fr="Une <strong>scène conteneur</strong> héberge les objets partagés (Level Manager, UI, sol, éclairage) et charge automatiquement chaque scène de niveau depuis le menu Start">A <strong>container scene</strong> holds the shared objects (Level Manager, UI, floor, lighting) and auto-loads every level scene from the Start menu</li>
             <li data-fr="Tous les niveaux sont chargés puis <strong>désactivés</strong> ; seuls les GameObjects du niveau courant sont activés, adressés par leur <strong>Build Index</strong>">All levels are loaded then <strong>deactivated</strong>; only the current level's GameObjects are turned on, addressed by their <strong>Build Index</strong></li>
-            <li data-fr="Les buts de chaque niveau sont attribués via une <strong>fonction mathématique</strong> : elle définit le <em>goalToDefend</em> et le <em>goalToAttack</em> de chaque joueur, en inversant les incréments pour les IDs de joueur impairs afin que chacun ait toujours un but à attaquer et un à défendre">Per-level goals are assigned through a <strong>math function</strong>: it sets each player's <em>goalToDefend</em> and <em>goalToAttack</em>, reversing the increments for odd player IDs so both always get one to attack and one to defend</li>
-            <li data-fr="Chaque but comptabilise les points qu'il encaisse, donnant une lecture en direct de l'avancée du match">Each goal tracks the points it receives, giving a live read on match progress</li>
+            <li data-fr="Les buts de chaque niveau sont attribués par une <strong>fonction mathématique</strong> : elle définit le <em>goalToDefend</em> et le <em>goalToAttack</em> de chaque joueur, en inversant les incréments pour les ID impairs, afin que chacun ait toujours un but à attaquer et un à défendre">Each level's goals are assigned by a <strong>math function</strong>: it sets each player's <em>goalToDefend</em> and <em>goalToAttack</em>, reversing the increments for odd player IDs so that both players always have one goal to attack and one to defend</li>
+            <li data-fr="Chaque but compte les points qu'il encaisse, ce qui permet de suivre le score en direct">Each goal counts the points scored against it, so the score can be followed live</li>
           </ul>
         </div>
       </div>
@@ -168,13 +168,13 @@
         <div class="task-body">
           <p class="task-label" data-fr="Système · Données joueur">System · Player data</p>
           <h3 data-fr="Gestion des données propres au joueur">Player-specific data management</h3>
-          <p data-fr="Chaque joueur est une <strong>entité de données</strong> autonome dans laquelle tout le jeu vient piocher — le personnage sur le terrain n'en est que la partie visible.">Every player is a self-contained <strong>data entity</strong> the whole game reads from — the character on the field is just the visible tip of it.</p>
+          <p data-fr="Chaque joueur est une <strong>entité de données</strong> autonome que le reste du jeu vient lire. Le personnage sur le terrain n'en est que la partie visible.">Each player is a self-contained <strong>data entity</strong> that the rest of the game reads from. The character on the field is only its visible part.</p>
           <ul>
-            <li data-fr="<strong>ID</strong> — identifie chaque joueur de façon unique et pilote la logique appariée (attribution des buts pair/impair, spawn…)"><strong>ID</strong> — uniquely identifies each player and drives paired logic (odd/even goal assignment, spawning…)</li>
-            <li data-fr="<strong>Couleur aléatoire</strong> — une couleur attribuée à chaque joueur, reprise sur sa casquette et la traînée de la balle pour que l'appartenance se lise instantanément"><strong>Random colour</strong> — a colour assigned per player, carried across their cap and ball trail so ownership is instantly readable</li>
-            <li data-fr="<strong>Manette liée</strong> — la manette associée à ce joueur, conservée à travers les déconnexions"><strong>Linked gamepad</strong> — the controller bound to this player, kept across disconnects</li>
-            <li data-fr="<strong>But</strong> — le but à attaquer et le but à défendre pour le niveau courant"><strong>Goal</strong> — the goal to attack and the goal to defend for the current level</li>
-            <li data-fr="<strong>État</strong> — l'action en cours du joueur : étourdi, dash, saisie, frappe…"><strong>State</strong> — the player's current action: stun, dashing, grabbing, hitting…</li>
+            <li data-fr="<strong>ID</strong> : propre à chaque joueur, il pilote la logique par paire (attribution des buts pair/impair, apparition…)"><strong>ID</strong>: unique to each player, it drives the paired logic (odd/even goal assignment, spawning…)</li>
+            <li data-fr="<strong>Couleur aléatoire</strong> : attribuée à chaque joueur et reprise sur sa casquette et sur la traînée de la balle, pour qu'on voie d'un coup d'œil qui est qui"><strong>Random color</strong>: assigned to each player and used on their cap and on the ball trail, so it's clear at a glance who is who</li>
+            <li data-fr="<strong>Manette liée</strong> : la manette associée au joueur, conservée en cas de déconnexion"><strong>Linked gamepad</strong>: the controller bound to the player, kept through disconnects</li>
+            <li data-fr="<strong>But</strong> : le but à attaquer et celui à défendre dans le niveau en cours"><strong>Goal</strong>: the goal to attack and the goal to defend on the current level</li>
+            <li data-fr="<strong>État</strong> : l'action en cours du joueur (étourdi, dash, saisie, frappe…)"><strong>State</strong>: what the player is doing right now (stunned, dashing, grabbing, hitting…)</li>
           </ul>
         </div>
       </div>
@@ -186,13 +186,13 @@
         </div>
         <div class="task-body">
           <p class="task-label" data-fr="Input · Multijoueur local">Input · Local multiplayer</p>
-          <h3 data-fr="Multijoueur local &amp; gestion des manettes">Local multiplayer &amp; multiplayer handling</h3>
+          <h3 data-fr="Multijoueur local &amp; gestion des manettes">Local multiplayer &amp; controller handling</h3>
           <p data-fr="L'appariement des manettes se fait en <strong>trois étapes</strong> pour lier de façon fiable chaque manette à son joueur.">Controller pairing runs in <strong>three steps</strong> to reliably bind each gamepad to its player.</p>
           <ul>
             <li data-fr="À la connexion, une nouvelle manette est enregistrée comme <strong>pendingController</strong>">On connection, a new gamepad is registered as a <strong>pendingController</strong></li>
-            <li data-fr="Elle est identifiée via le <strong>HashSet GamePad</strong> d'Unity pour savoir à quel joueur elle appartient">It is identified through Unity's <strong>GamePad HashSet</strong> to know which player it belongs to</li>
-            <li data-fr="Elle est ensuite reliée à tous ses objets dépendants — <em>SpawnPlayer</em>, valeurs, visuels et contrôle">It is then linked to all its dependent objects — <em>SpawnPlayer</em>, values, visuals and control</li>
-            <li data-fr="Comme chaque manette est enregistrée dans le HashSet, une <strong>manette qui se reconnecte</strong> est reconnue et ré-attribuée au même joueur">Because each controller is recorded in the HashSet, a <strong>reconnecting pad</strong> is recognised and re-assigned to the same player</li>
+            <li data-fr="Le <strong>HashSet GamePad</strong> d'Unity permet de savoir à quel joueur elle appartient">Unity's <strong>GamePad HashSet</strong> tells which player it belongs to</li>
+            <li data-fr="Elle est ensuite reliée à tous les objets qui en dépendent : <em>SpawnPlayer</em>, valeurs, visuels et contrôle">It is then linked to everything that depends on it: <em>SpawnPlayer</em>, values, visuals and control</li>
+            <li data-fr="Comme chaque manette est enregistrée dans le HashSet, une <strong>manette qui se reconnecte</strong> est reconnue et réattribuée au même joueur">Because every controller is stored in the HashSet, a <strong>reconnecting gamepad</strong> is recognized and given back to the same player</li>
           </ul>
           <details class="code-block">
             <summary><span data-fr="Voir le code · MultiplayerManager">See the code · MultiplayerManager</span><span class="file">C#</span></summary>
@@ -261,12 +261,12 @@ public struct PlayerData
         </div>
         <div class="task-body">
           <p class="task-label">UI · Menus</p>
-          <h3>Menu Start / Pause</h3>
-          <p data-fr="Le flux habituel autour d'un match — un <strong>menu de démarrage</strong> pour lancer ou quitter le jeu, et une <strong>surcouche de pause</strong> pour le figer en pleine manche.">The everyday flow around a match — a <strong>start menu</strong> to launch or quit the game, and a <strong>pause overlay</strong> to freeze it mid-round.</p>
+          <h3 data-fr="Menus Start / Pause">Start / Pause menus</h3>
+          <p data-fr="Les écrans autour d'un match : un <strong>menu de démarrage</strong> pour lancer ou quitter le jeu, et un <strong>menu pause</strong> qui fige la partie en pleine manche.">The screens around a match: a <strong>start menu</strong> to launch or quit the game, and a <strong>pause menu</strong> that freezes play mid-round.</p>
           <ul>
-            <li data-fr="<strong>Menu Start</strong> — Play pour entrer dans un match, Exit pour quitter, entièrement navigable à la manette"><strong>Start menu</strong> — Play to jump into a match, Exit to quit, fully controller-navigable</li>
-            <li data-fr="<strong>Pause</strong> — fige le jeu (time scale) et affiche la surcouche, puis reprend exactement là où on s'était arrêté"><strong>Pause</strong> — freezes the game (time scale) and displays the overlay, resuming exactly where it left off</li>
-            <li data-fr="Les deux sont câblés à la Game State Machine pour que le jeu sache toujours s'il est dans un menu, en jeu ou en pause">Both wired to the Game State Machine so the game always knows whether it's in a menu, playing or paused</li>
+            <li data-fr="<strong>Menu Start</strong> : Play pour lancer un match, Exit pour quitter, entièrement navigable à la manette"><strong>Start menu</strong>: Play to start a match, Exit to quit, fully navigable with a controller</li>
+            <li data-fr="<strong>Pause</strong> : fige le jeu (time scale) et affiche le menu, puis reprend exactement là où la partie s'était arrêtée"><strong>Pause</strong>: freezes the game (time scale), shows the menu, then resumes exactly where play stopped</li>
+            <li data-fr="Les deux sont reliés à la Game State Machine, pour que le jeu sache toujours s'il est dans un menu, en partie ou en pause">Both are wired to the Game State Machine, so the game always knows whether it's in a menu, playing or paused</li>
           </ul>
         </div>
       </div>
@@ -279,11 +279,11 @@ public struct PlayerData
         <div class="task-body">
           <p class="task-label">Game feel · Juice</p>
           <h3 data-fr="Effets de game feel">Game feel effects</h3>
-          <p data-fr="Le game feel s'améliore à mesure que le joueur maîtrise les contrôles et que le tempo de la manche évolue, l'entraînant peu à peu dans un profond <strong>état de flow</strong>. Dans ce contexte, la sensation de &quot;bien jouer&quot; devient un défi et un objectif en soi.">The game feel improves with the player's mastery of the controls and the evolving tempo of the round, gradually drawing the player into a deep <strong>flow state</strong>. In this context, the feeling of "playing well" becomes a challenge and a goal in itself.</p>
+          <p data-fr="À mesure que le joueur maîtrise les contrôles et que le rythme de la manche évolue, le jeu devient plus agréable à jouer, ce qui l'amène peu à peu vers un <strong>état de flow</strong>, où « bien jouer » devient un objectif en soi.">As players master the controls and the pace of the round shifts, the game feels better and better to play, which gradually draws them into a <strong>flow state</strong> where playing well becomes a goal in itself.</p>
           <ul>
-            <li data-fr="<strong>Screenshake au rebond</strong> — la caméra tressaute à l'impact pour vendre la vitesse et la puissance de la balle"><strong>Screenshake on bounce</strong> — the camera kicks on impact to sell the ball's speed and power</li>
-            <li data-fr="<strong>Confettis au but</strong> — une gerbe de particules célèbre chaque point et ponctue la victoire"><strong>Confetti on goal</strong> — a burst of particles celebrates each score and punctuates the win</li>
-            <li data-fr="<strong>Traînée de balle</strong> — la balle laisse une traînée de la couleur du dernier à l'avoir touchée, montrant d'un coup d'œil à qui elle appartient et pour qui elle est dangereuse"><strong>Ball trail</strong> — the ball trails the colour of whoever hit it last, showing at a glance who owns it and to whom it's dangerous</li>
+            <li data-fr="<strong>Screenshake au rebond</strong> : la caméra tremble à l'impact pour faire sentir la vitesse et la puissance de la balle"><strong>Screenshake on bounce</strong>: the camera shakes on impact to sell the ball's speed and power</li>
+            <li data-fr="<strong>Confettis au but</strong> : une gerbe de particules à chaque point et à la victoire"><strong>Confetti on goal</strong>: a burst of particles for every point and for the win</li>
+            <li data-fr="<strong>Traînée de balle</strong> : la traînée prend la couleur du dernier joueur à avoir touché la balle, ce qui montre d'un coup d'œil à qui elle appartient et qui elle menace"><strong>Ball trail</strong>: the trail takes the color of the last player to hit the ball, showing at a glance who owns it and who it threatens</li>
           </ul>
         </div>
       </div>
@@ -296,11 +296,11 @@ public struct PlayerData
         <div class="task-body">
           <p class="task-label" data-fr="Architecture · Machine à états">Architecture · State machine</p>
           <h3>Game State Machine</h3>
-          <p data-fr="Un unique script qui <strong>pilote tout le jeu</strong>, sachant toujours exactement dans quel état il se trouve — menus, chargement, en jeu, pause ou fin de partie.">A single script that <strong>drives the whole game</strong>, always knowing exactly which state it is in — menus, loading, in-game, pause or end game.</p>
+          <p data-fr="Un seul script <strong>pilote tout le jeu</strong> et sait toujours dans quel état il se trouve : menus, chargement, en partie, pause ou fin de partie.">A single script <strong>runs the whole game</strong> and always knows which state it's in: menus, loading, playing, paused or end of game.</p>
           <ul>
-            <li data-fr="Chaque état (<em>Menu, Loading, Playing, Pause, End Game</em>) a son propre script dédié">Each state (<em>Menu, Loading, Playing, Pause, End Game</em>) has its own dedicated script</li>
-            <li data-fr="La machine à états <strong>démarre chacun dans le bon ordre et au bon moment</strong>">The state machine <strong>starts each one in the right order and at the right moment</strong></li>
-            <li data-fr="Sert de colonne vertébrale à laquelle s'accroche le reste du jeu — dont le Level Manager, lancé pendant l'état Playing">Acts as the backbone the rest of the game hangs off — including the Level Manager, launched during the Playing state</li>
+            <li data-fr="Chaque état (<em>Menu, Loading, Playing, Pause, End Game</em>) a son propre script">Each state (<em>Menu, Loading, Playing, Pause, End Game</em>) has its own script</li>
+            <li data-fr="La machine à états <strong>lance chacun dans le bon ordre et au bon moment</strong>">The state machine <strong>starts each one in the right order, at the right time</strong></li>
+            <li data-fr="Tout le reste du jeu s'appuie dessus, y compris le Level Manager, lancé pendant l'état Playing">The rest of the game builds on it, including the Level Manager, which starts in the Playing state</li>
           </ul>
         </div>
       </div>
@@ -315,7 +315,7 @@ public struct PlayerData
         <h2 data-fr="Construire l'arène">Building the arena</h2>
       </div>
 
-      <p data-fr="Les arènes sont le cœur du level design. J'ai conçu chacune d'abord <strong>en blueprint</strong> — murs, angles et placement des buts — avant de l'<strong>intégrer dans le moteur</strong>. Schéma et version finale côte à côte, les trois niveaux montrent comment le terrain <strong>passe d'une forme symétrique épurée à une géométrie de plus en plus retorse</strong>, laissant aux rebonds toujours plus de marge pour devenir vicieux.">The arenas are the heart of the level design. I built each one as a <strong>blueprint first</strong> — walls, angles and goal placement — then <strong>integrated it in-engine</strong>. Placed schema next to final, the three levels show how the playfield <strong>grows from a clean symmetric shape to increasingly tricky geometry</strong>, giving the bounces more and more room to get vicious.</p>
+      <p data-fr="Les arènes sont au cœur du level design. J'ai d'abord dessiné chacune <strong>sur plan</strong> (murs, angles, placement des buts) avant de l'<strong>intégrer dans le moteur</strong>. Avec le plan et la version finale côte à côte, on voit les trois niveaux passer d'une <strong>forme symétrique épurée à une géométrie de plus en plus retorse</strong>, qui laisse toujours plus de place aux rebonds vicieux.">The arenas are the core of the level design. I first drew each one <strong>as a top-down layout</strong> (walls, angles, goal placement), then <strong>built it in the engine</strong>. With each plan next to its final version, you can see the three levels go from a <strong>clean symmetric shape to increasingly tricky geometry</strong>, leaving more and more room for nasty bounces.</p>
 
       <!-- ── LEVEL 1 · CLASSIC OCTAGON ── -->
       <div class="task">
@@ -328,11 +328,11 @@ public struct PlayerData
         <div class="task-body">
           <p class="task-label" data-fr="Level Design · Niveau 1">Level Design · Level 1</p>
           <h3>Classic Octagon</h3>
-          <p data-fr="L'arène de départ — un <strong>octogone parfaitement symétrique</strong> et épuré, sans obstacle, pour que les joueurs apprennent les rebonds sur un terrain équitable et lisible.">The starting arena — a clean, fully <strong>symmetric octagon</strong> with no obstacles, so players learn the bounces on a fair, readable field.</p>
+          <p data-fr="L'arène de départ : un <strong>octogone parfaitement symétrique</strong>, sans obstacle, où les joueurs apprennent les rebonds sur un terrain équitable et lisible.">The starting arena: a clean, fully <strong>symmetric octagon</strong> with no obstacles, where players learn the bounces on a fair, readable field.</p>
           <ul>
-            <li data-fr="Symétrie parfaite : identique pour les deux joueurs, buts centrés de chaque côté">Perfect symmetry: identical for both players, goals centred on each side</li>
-            <li data-fr="Aucun danger — focus total sur le déplacement, la frappe et la lecture des rebonds">No hazards — focus entirely on movement, hitting and reading rebounds</li>
-            <li data-fr="Une forme ouverte aux angles de murs doux garde la balle prévisible">Open shape with gentle wall angles keeps the ball predictable</li>
+            <li data-fr="Symétrie parfaite : identique pour les deux joueurs, buts centrés de chaque côté">Perfect symmetry: identical for both players, goals centered on each side</li>
+            <li data-fr="Aucun danger : tout se joue sur le déplacement, la frappe et la lecture des rebonds">No hazards: it's all about movement, hitting and reading rebounds</li>
+            <li data-fr="La forme ouverte et les angles de murs doux gardent la balle prévisible">The open shape and gentle wall angles keep the ball predictable</li>
           </ul>
         </div>
       </div>
@@ -352,7 +352,7 @@ public struct PlayerData
           <ul>
             <li data-fr="Une zone centrale scinde le terrain et force les joueurs à composer avec">A central zone splits the field and forces players to play around it</li>
             <li data-fr="Quatre segments de mur inclinés ouvrent de nouvelles trajectoires de rebond pour des tirs plus retors">Four angled wall segments open up new bounce paths for trickier shots</li>
-            <li data-fr="Toujours symétrique, mais lire la balle demande désormais une vraie anticipation">Still symmetric, but reading the ball now takes real anticipation</li>
+            <li data-fr="Toujours symétrique, mais lire la balle demande désormais plus d'anticipation">Still symmetric, but reading the ball now takes more anticipation</li>
           </ul>
         </div>
       </div>
@@ -368,11 +368,11 @@ public struct PlayerData
         <div class="task-body">
           <p class="task-label" data-fr="Level Design · Niveau 3">Level Design · Level 3</p>
           <h3>Radiant</h3>
-          <p data-fr="L'arène la plus technique — un <strong>terrain anguleux</strong> plus large, bordé de déflecteurs et de couverts, pensé pour les <strong>rebonds les plus sournois</strong>.">The most technical arena — a wider, <strong>angular playfield</strong> lined with deflectors and cover, built for the <strong>sneakiest bounces</strong>.</p>
+          <p data-fr="L'arène la plus technique : un <strong>terrain anguleux</strong> plus large, bordé de déflecteurs et de couverts, pensé pour les <strong>rebonds les plus sournois</strong>.">The most technical arena: a wider, <strong>angular playfield</strong> lined with deflectors and cover, built for the <strong>sneakiest bounces</strong>.</p>
           <ul>
-            <li data-fr="Des murs en dents de scie et des déflecteurs d'angle multiplient les angles possibles">Saw-tooth walls and corner deflectors multiply the possible angles</li>
-            <li data-fr="Un bloc central et des couverts pour faire ricocher les tirs autour">Central block and cover objects to bank shots around</li>
-            <li data-fr="Récompense la maîtrise : l'espace le plus riche pour marquer ces buts &quot;vicieux&quot;">Rewards mastery: the richest space to land those "vicious" goals</li>
+            <li data-fr="Des murs en dents de scie et des déflecteurs dans les coins multiplient les angles possibles">Saw-tooth walls and corner deflectors multiply the possible angles</li>
+            <li data-fr="Un bloc central et des couverts autour desquels faire ricocher les tirs">A central block and cover to bank shots around</li>
+            <li data-fr="Récompense les joueurs les plus habiles : c'est l'arène qui offre le plus de possibilités pour marquer ces buts « vicieux »">Rewards skilled players: it's the arena with the most options for those "vicious" goals</li>
           </ul>
         </div>
       </div>
@@ -384,7 +384,7 @@ public struct PlayerData
     <div class="wrap">
       <div class="cta">
         <h2 data-fr="Envie d'y jouer ?">Want to play it?</h2>
-        <p data-fr="Prends une manette et un ami : Blitz Ball se joue en 1v1 local.">Grab a controller and a friend: Blitz Ball is played 1v1 on a shared screen.</p>
+        <p data-fr="Il suffit de deux manettes : Blitz Ball se joue en 1v1 local, sur un même écran.">All it takes is two controllers: Blitz Ball is played 1v1 locally, on a shared screen.</p>
         <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap">
           <!-- TODO: remettre le bouton quand la page itch.io existera : <a href="URL_ITCH" target="_blank" rel="noopener" class="btn btn-primary" data-fr="Jouer / itch.io">Play / itch.io</a> -->
           <a href="index.html#work" class="btn btn-ghost" data-fr="Autres projets">Other projects</a>

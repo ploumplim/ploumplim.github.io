@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Over the Garden — Case Study · Baptiste Moreau</title>
-<meta name="description" content="Case study: Over the Garden, a beat'em up where you battle ruthless vegetables and plant them to win the harvest." />
+<title>Over the Garden · Case Study · Baptiste Moreau</title>
+<meta name="description" content="Case study of Over the Garden, a top-down beat 'em up where the player fights ruthless vegetables and plants them to win." />
 
 <!-- Favicon (inline accent square, no file needed) -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234C82F0'/%3E%3C/svg%3E" />
 
 <!-- Social preview (Open Graph / Twitter) -->
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Over the Garden — Case Study · Baptiste Moreau" />
-<meta property="og:description" content="A beat'em up where you battle ruthless vegetables and plant them to win the harvest." />
+<meta property="og:title" content="Over the Garden · Case Study · Baptiste Moreau" />
+<meta property="og:description" content="A top-down beat 'em up where the player fights ruthless vegetables and plants them to win." />
 <meta property="og:image" content="https://baptistemoreau.games/assets/og/over-the-garden.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="627" />
@@ -53,13 +53,13 @@
   <!-- ===================== HERO ===================== -->
   <header class="hero">
     <div class="wrap">
-      <p class="eyebrow">construct 3d · blueprint · beat'em up</p>
+      <p class="eyebrow">construct 3 · blueprint · beat'em up</p>
       <h1>Over&nbsp;the&nbsp;<span class="accent">Garden</span></h1>
       <p class="role-line" data-fr="Programmeur Gameplay · Artiste · Game Designer">Gameplay Programmer · Game Artist · Game Designer</p>
 
       <div class="lead">
-        <p data-fr="Affronte des <strong>légumes impitoyables</strong> sur un champ de bataille.">Take on <strong>ruthless vegetables</strong> on a battlefield.</p>
-        <p data-fr="Plante-les pour récolter une <strong>moisson abondante</strong> et remporter la partie.">Plant them to reap a <strong>bountiful harvest</strong> and win the game.</p>
+        <p data-fr="Un beat'em up contre des <strong>légumes impitoyables</strong>, sur un champ de bataille.">A beat 'em up against <strong>ruthless vegetables</strong> on a battlefield.</p>
+        <p data-fr="Au lieu de les tuer, le joueur les plante pour obtenir une <strong>récolte abondante</strong> et remporter la partie.">Instead of killing them, the player plants them to grow a <strong>big harvest</strong> and win the game.</p>
       </div>
 
       <div class="tags">
@@ -88,7 +88,7 @@
         <h2 data-fr="Game Design">Game Design</h2>
       </div>
 
-      <p data-fr="Over the Garden est un <strong>beat'em up en vue de dessus</strong> sur PC, réalisé en équipe de trois avec Antoine Vacherie et Léa Margnes. L'intention : créer un <strong>décalage</strong> entre un gameplay exigeant, qui demande plus d'un essai pour être terminé, et une direction artistique cartoon, enfantine et joyeuse.">Over the Garden is a <strong>top-down beat'em up</strong> for PC, made by a team of three with Antoine Vacherie and Léa Margnes. The intent: create a <strong>contrast</strong> between demanding gameplay, which should take more than one try to beat, and a cartoonish, childlike, cheerful art direction.</p>
+      <p data-fr="Over the Garden est un <strong>beat'em up en vue de dessus</strong> sur PC, réalisé à trois avec Antoine Vacherie et Léa Margnes. Nous voulions un <strong>décalage</strong> entre un gameplay exigeant, qui demande plus d'un essai pour être terminé, et une direction artistique cartoon, enfantine et joyeuse.">Over the Garden is a <strong>top-down beat 'em up</strong> for PC, made as a team of three with Antoine Vacherie and Léa Margnes. We wanted a <strong>contrast</strong> between demanding gameplay that takes more than one try to beat and a cheerful, childlike cartoon art direction.</p>
 
       <!-- ── BLOCK 1 ── -->
       <div class="task">
@@ -98,13 +98,13 @@
         <div class="task-body">
           <p class="task-label" data-fr="Game Design · Boucle principale">Game Design · Core loop</p>
           <h3 data-fr="Ratisser, planter, arroser">Rake, plant, water</h3>
-          <p data-fr="On ne tue pas les ennemis, on les plante. Le joueur dispose de trois outils de jardinier à utiliser dans un ordre précis sur les parcelles du terrain pour transformer un ennemi en point d'objectif.">Enemies aren't killed, they're planted. The player has three gardening tools to use in a precise order on the field's plots to turn an enemy into a point toward the objective.</p>
+          <p data-fr="On ne tue pas les ennemis, on les plante. Le joueur dispose de trois outils de jardinier, à utiliser dans un ordre précis sur les parcelles du terrain pour transformer un ennemi en point d'objectif.">Enemies aren't killed, they're planted. The player has three gardening tools to use in a set order on the field's plots to turn an enemy into a point toward the objective.</p>
           <ul>
-            <li data-fr="<strong>Râteau</strong> (L1) : prépare une parcelle vierge"><strong>Rake</strong> (L1): prepares an unprepared plot</li>
+            <li data-fr="<strong>Râteau</strong> (L1) : prépare une parcelle vierge"><strong>Rake</strong> (L1): prepares an empty plot</li>
             <li data-fr="<strong>Pelle</strong> (Carré) : plante un ennemi qui passe sur une parcelle préparée, avec un timing qui dépend de sa taille et de sa vitesse"><strong>Shovel</strong> (Square): plants an enemy crossing a prepared plot, with timing that depends on its size and speed</li>
             <li data-fr="<strong>Arrosoir</strong> (R1) : arrose une parcelle plantée et ajoute le point à l'objectif"><strong>Watering can</strong> (R1): waters a planted plot and adds the point to the objective</li>
             <li data-fr="Chaque coup déclenche des <strong>freeze frames</strong> : le joueur s'engage sur chaque action et doit lire le terrain avant d'agir">Every swing triggers <strong>freeze frames</strong>: the player commits to each action and has to read the field before acting</li>
-            <li data-fr="Objectifs imbriqués : planter un ennemi, remplir un quota (ex. 3 piments, 15 carottes, 5 patates), puis compléter l'objectif global pour gagner, avec seulement 5 PV">Nested objectives: plant one enemy, fill a quota (e.g. 3 chilies, 15 carrots, 5 potatoes), then complete the global objective to win, with only 5 HP</li>
+            <li data-fr="Objectifs imbriqués : planter un ennemi, remplir un quota (ex. 3 piments, 15 carottes, 5 patates), puis compléter l'objectif global pour gagner, avec seulement 5 PV">Nested objectives: plant an enemy, fill a quota (e.g. 3 chilies, 15 carrots, 5 potatoes), then complete the overall objective to win, with only 5 HP</li>
           </ul>
         </div>
       </div>
@@ -117,12 +117,12 @@
         <div class="task-body">
           <p class="task-label" data-fr="Game Design · Itérations">Game Design · Iterations</p>
           <h3 data-fr="De la vue de côté à une grille lisible">From side view to a readable grid</h3>
-          <p data-fr="La première version était en vue de côté : trois armes, chacune capable de planter un type d'ennemi, et un timer pour mettre la pression. La gestion de l'espace n'était pas lisible, le jeu est donc passé en vue de dessus, puis sur une grille de parcelles inspirée de Plants vs. Zombies.">The first version was in side view: three weapons, each able to plant one enemy type, and a timer to add pressure. Managing space wasn't readable, so the game moved to a top-down view, then to a grid of plots inspired by Plants vs. Zombies.</p>
+          <p data-fr="La première version était en vue de côté : trois armes, chacune capable de planter un type d'ennemi, et un timer pour mettre la pression. L'espace était difficile à lire, le jeu est donc passé en vue de dessus, puis sur une grille de parcelles inspirée de Plants vs. Zombies.">The first version used a side view: three weapons, each able to plant one type of enemy, and a timer to add pressure. Space was hard to read, so the game moved to a top-down view, then to a grid of plots inspired by Plants vs. Zombies.</p>
           <ul>
             <li data-fr="Vue de dessus avec 3/4 de l'écran pour le jeu, puis tous les éléments réduits pour libérer de la place">Top-down view with 3/4 of the screen for play, then every element scaled down to free up space</li>
-            <li data-fr="Les ennemis fonçaient d'abord tous sur le joueur ; chacun a ensuite reçu son propre pattern (référence Moonlighter) pour que leurs trajectoires deviennent une information à lire">Enemies first all chased the player; each then got its own pattern (Moonlighter reference) so their paths become information to read</li>
+            <li data-fr="Au début, tous les ennemis fonçaient sur le joueur ; chacun a ensuite reçu son propre pattern (avec Moonlighter comme référence), pour que leurs trajectoires deviennent une information à lire">At first every enemy chased the player; each one then got its own movement pattern (with Moonlighter as a reference), so their paths became information to read</li>
             <li data-fr="Boucles de prédiction pensées pour les situations clés : planter la patate avant que la carotte arrive, ratisser devant une vague de carottes, planter le piment tout de suite ou garder la place">Prediction loops designed around key situations: plant the potato before the carrot arrives, rake a plot ahead of a carrot wave, plant the chili now or save the spot</li>
-            <li data-fr="Caméra : vue de dessus sur le terrain, mais personnages face caméra en vue de côté">Camera: top-down on the field, but characters face the camera in side view</li>
+            <li data-fr="Caméra : vue de dessus sur le terrain, mais personnages dessinés de côté, face caméra">Camera: top-down over the field, but the characters are drawn from the side, facing the camera</li>
           </ul>
         </div>
       </div>
@@ -134,7 +134,7 @@
     <div class="wrap">
       <div class="section-head">
         <span class="section-num">02</span>
-        <h2 data-fr="Programmation">Game Programming</h2>
+        <h2 data-fr="Programmation">Programming</h2>
       </div>
 
       <p data-fr="Programmation gameplay sous Construct : la machine à états des parcelles liée aux outils, le comportement de chaque ennemi et les feedbacks qui rendent chaque action lisible.">Gameplay programming in Construct: the plot state machine tied to the tools, each enemy's behavior and the feedback that makes every action readable.</p>
@@ -145,14 +145,14 @@
           <img loading="lazy" src="assets/OverTheGarden/parcelles.png" alt="Parcelles dans leurs différents états : vierge, ratissée, plantée, arrosée / Plots in their different states: unprepared, raked, planted, watered" />
         </div>
         <div class="task-body">
-          <p class="task-label" data-fr="Programmation · Systèmes">Game Programming · Systems</p>
+          <p class="task-label" data-fr="Programmation · Systèmes">Programming · Systems</p>
           <h3 data-fr="Machine à états des parcelles">Plot state machine</h3>
-          <p data-fr="Chaque parcelle passe par quatre états : vierge, ratissée, plantée, arrosée. Chaque outil n'agit que sur l'état correspondant, ce qui traduit l'ordre des outils du design en une règle simple et robuste.">Each plot goes through four states: unprepared, raked, planted, watered. Each tool only acts on the matching state, turning the design's tool order into a simple, robust rule.</p>
+          <p data-fr="Chaque parcelle passe par quatre états : vierge, ratissée, plantée, arrosée. Chaque outil n'agit que sur l'état correspondant, ce qui traduit l'ordre des outils voulu par le design en une règle simple et fiable.">Each plot goes through four states: empty, raked, planted, watered. Each tool only works on the matching state, which turns the tool order from the design into a simple, reliable rule.</p>
           <ul>
             <li data-fr="La pelle ne plante que si un ennemi chevauche une parcelle ratissée au moment du coup">The shovel only plants if an enemy overlaps a raked plot when the hit lands</li>
             <li data-fr="Arroser une parcelle plantée incrémente le compteur de l'ennemi sur la pancarte d'objectif ; l'écran de victoire se lance quand tous les quotas sont remplis">Watering a planted plot increments that enemy's counter on the objective sign; the victory screen loads once every quota is met</li>
             <li data-fr="Un coup raté laisse la parcelle intacte et joue un son dans le vide, pour que le joueur comprenne pourquoi rien ne s'est passé">A missed hit leaves the plot untouched and plays a whoosh, so the player understands why nothing happened</li>
-            <li data-fr="Un dégât retire un PV et déclenche l'animation du pétale qui tombe ; à 0, la scène de game over se lance">Taking a hit removes 1 HP and triggers the falling-petal animation; at 0, the game-over scene loads</li>
+            <li data-fr="Un dégât retire un PV et déclenche l'animation du pétale qui tombe ; à 0, la scène de game over se lance">Getting hit removes 1 HP and triggers the falling-petal animation; at 0 HP, the game-over scene loads</li>
           </ul>
         </div>
       </div>
@@ -167,13 +167,13 @@
           </div>
         </div>
         <div class="task-body">
-          <p class="task-label" data-fr="Programmation · IA">Game Programming · AI</p>
+          <p class="task-label" data-fr="Programmation · IA">Programming · AI</p>
           <h3 data-fr="Trois ennemis, trois patterns">Three enemies, three patterns</h3>
           <p data-fr="Chaque légume a son propre déplacement, pour que le terrain donne toujours au joueur quelque chose à anticiper.">Each vegetable has its own movement, so the field always gives the player something to anticipate.</p>
           <ul>
             <li data-fr="<strong>Patate</strong> : la seule qui vise le joueur. Une cible le suit ; dès qu'il est dessus, la patate roule droit sur lui. Un signe « attention » annonce où elle va apparaître"><strong>Potato</strong>: the only one that targets the player. A target follows them; once they're on it, the potato rolls straight at them. A warning sign shows where it will spawn</li>
-            <li data-fr="<strong>Piment</strong> : lent et peureux, il fait des allers-retours de haut en bas et se décale d'une case à chaque mur"><strong>Chili</strong>: slow and fearful, it sweeps up and down the field and shifts one tile over at every wall</li>
-            <li data-fr="<strong>Carotte</strong> : apparaît d'un côté du terrain et le traverse en ligne droite en tournoyant comme une perceuse, par vagues"><strong>Carrot</strong>: spawns on one side of the field and drills straight across it, in waves</li>
+            <li data-fr="<strong>Piment</strong> : lent et peureux, il fait des allers-retours de haut en bas et se décale d'une case à chaque mur"><strong>Chili</strong>: slow and timid, it sweeps up and down the field and shifts one tile over at every wall</li>
+            <li data-fr="<strong>Carotte</strong> : apparaît d'un côté du terrain et le traverse en ligne droite en tournoyant comme une perceuse, par vagues"><strong>Carrot</strong>: spawns on one side of the field and crosses it in a straight line, spinning like a drill, in waves</li>
             <li data-fr="<strong>Musique adaptative</strong> : trois versions du même morceau jazz (120 BPM) dont la batterie s'intensifie avec le nombre d'ennemis à l'écran"><strong>Adaptive music</strong>: three versions of the same jazz track (120 BPM) whose drums build up with the number of enemies on screen</li>
           </ul>
         </div>
@@ -189,7 +189,7 @@
         <h2 data-fr="Direction artistique">Game Art</h2>
       </div>
 
-      <p data-fr="Un style cartoon volontairement en décalage avec le défi du gameplay. Chaque choix de couleur sert la lisibilité : un décor plat et sombre, des ennemis aux couleurs chaudes et un fermier en bleu froid qui se détache de tout le reste.">A cartoon style deliberately at odds with the gameplay's challenge. Every color choice serves readability: a flat, dark background, warm-colored enemies and a cool-blue farmer who stands out from everything else.</p>
+      <p data-fr="Un style cartoon volontairement en décalage avec la difficulté du gameplay. Chaque choix de couleur sert la lisibilité : un décor plat et sombre, des ennemis aux couleurs chaudes et un fermier en bleu froid qui se détache de tout le reste.">The cartoon style is deliberately at odds with how hard the game is. Every color choice serves readability: a flat, dark background, warm-colored enemies and a cool-blue farmer who stands out from everything else.</p>
 
       <!-- ── BLOCK 1 ── -->
       <div class="task">
@@ -201,17 +201,17 @@
           <h3 data-fr="Des personnages au caractère lisible">Characters with readable personalities</h3>
           <p data-fr="Le caractère de chaque ennemi passe par ses yeux et sa posture, et son design explique son comportement.">Each enemy's personality comes through its eyes and posture, and its design explains its behavior.</p>
           <ul>
-            <li data-fr="<strong>Piment</strong> : premier ennemi créé, il a fixé la DA. Sans jambes, il marche sur ses flammes, avec des bottes ailées à la Hermès pour la lisibilité"><strong>Chili</strong>: the first enemy designed, it set the art direction. With no legs, it walks on its flames, with Hermes-style winged boots for readability</li>
-            <li data-fr="<strong>Patate</strong> : la plus itérée, une brute un peu bête inspirée de Cuphead et de Taz, avec une morsure sur le crâne pour un côté zombie"><strong>Potato</strong>: the most iterated, a dim-witted brute inspired by Cuphead and Taz, with a bite on its skull for a zombie touch</li>
+            <li data-fr="<strong>Piment</strong> : premier ennemi créé, c'est lui qui a fixé la DA. Sans jambes, il marche sur ses flammes, avec des bottes ailées à la Hermès pour la lisibilité"><strong>Chili</strong>: the first enemy designed, it set the art direction. It has no legs and walks on its flames, with Hermes-style winged boots for readability</li>
+            <li data-fr="<strong>Patate</strong> : la plus retravaillée, une brute un peu bête inspirée de Cuphead et de Taz, avec une morsure sur le crâne pour un côté zombie"><strong>Potato</strong>: the most reworked design, a dim-witted brute inspired by Cuphead and Taz, with a bite mark on its skull for a zombie touch</li>
             <li data-fr="<strong>Carotte</strong> : joyeuse et inoffensive en apparence, sa queue devient une perceuse pour expliquer pourquoi elle fait des dégâts"><strong>Carrot</strong>: cheerful and harmless-looking, its tail becomes a drill to explain why it deals damage</li>
-            <li data-fr="<strong>Fermier</strong> : basé sur une référence Ben 10, animé à partir de photos de vrais gestes au râteau, à la pelle et à l'arrosoir (sprite sheets de course et d'attaque)"><strong>Farmer</strong>: based on a Ben 10 reference, animated from photos of real rake, shovel and watering-can gestures (run and attack sprite sheets)</li>
+            <li data-fr="<strong>Fermier</strong> : basé sur une référence Ben 10, animé à partir de photos de vrais gestes au râteau, à la pelle et à l'arrosoir (sprite sheets de course et d'attaque)"><strong>Farmer</strong>: based on a Ben 10 reference, animated from photos of real raking, digging and watering movements (run and attack sprite sheets)</li>
           </ul>
         </div>
       </div>
 
       <!-- ── PLANCHE GAME UI (full height, not zoomable) ── -->
       <h3 style="text-align:center; margin:40px 0 0" data-fr="Planche Game UI">Game UI Sheet</h3>
-      <p style="text-align:center; max-width:640px; margin:12px auto 0" data-fr="Cette planche rassemble tout mon travail en Game Art sur le projet : les personnages, de leurs croquis à leurs animations, les armes, les sols, le décor et les éléments d'UI. Faites défiler pour la parcourir en entier.">This sheet brings together all my Game Art work on the project: the characters, from sketches to animations, the weapons, the ground tiles, the background and the UI elements. Scroll down to see it all.</p>
+      <p style="text-align:center; max-width:640px; margin:12px auto 0" data-fr="Cette planche rassemble tout mon travail de Game Art sur le projet : les personnages, des croquis aux animations, les armes, les sols, le décor et les éléments d'UI. Faites défiler pour la voir en entier.">This sheet gathers all my Game Art work on the project: the characters from sketches to animation, the weapons, the ground tiles, the background and the UI. Scroll to see all of it.</p>
       <figure style="margin:16px auto 32px; max-width:613px">
         <img src="assets/OverTheGarden_PlancheUI.png" alt="Over the Garden — Game UI sheet: characters, sketches, animations, weapons and UI elements" loading="lazy" style="display:block; width:100%; height:auto; border-radius:12px" />
         <figcaption class="mono" style="text-align:center; margin-top:10px; color:var(--muted, #9AA4B2); font-size:13px" data-fr="Personnages, croquis, animations, armes et éléments d'UI">Characters, sketches, animations, weapons and UI elements</figcaption>
@@ -224,7 +224,7 @@
     <div class="wrap">
       <div class="cta">
         <h2 data-fr="Envie d'y jouer ?">Want to play it?</h2>
-        <p data-fr="La page itch.io du jeu est disponible ci-dessous.">The game's itch.io page is available below.</p>
+        <p data-fr="Le jeu est disponible sur itch.io.">The game is available on itch.io.</p>
         <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap">
           <a href="https://ploumplim.itch.io/over-the-garden" target="_blank" rel="noopener" class="btn btn-primary" data-fr="Jouer / itch.io">Play / itch.io</a>
           <a href="index.html#work" class="btn btn-ghost" data-fr="Autres projets">Other projects</a>
