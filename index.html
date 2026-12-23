@@ -175,6 +175,19 @@ body{ font-size:19.5px; }
 }
 
 .cta-row{ display:flex; gap:14px; flex-wrap:wrap; }
+/* Resumes: one row of three equal buttons under "View work" */
+.cv-block{ margin-top:22px; }
+.cv-label{
+  font-family:'JetBrains Mono',monospace; font-size:13.5px; color:var(--muted-2);
+  text-transform:uppercase; letter-spacing:.05em; margin-bottom:10px;
+}
+.cv-row{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.cv-row .btn{
+  justify-content:flex-start; text-align:left; font-size:15px; line-height:1.25;
+  padding:12px 14px; gap:10px; height:100%;
+}
+.cv-row .btn svg{ flex:none; }
+@media (max-width:560px){ .cv-row{ grid-template-columns:1fr; } }
 .btn{
   font-family:var(--font-display); font-weight:600; font-size:17.5px;
   padding:13px 22px; border-radius:11px; cursor:pointer; border:1px solid transparent;
@@ -421,16 +434,24 @@ body{ font-size:19.5px; }
           <span data-fr="Voir mes projets">View work</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <!-- Four CVs next to index.html: gameplay programming and game design + programming,
-             each in English (Resume_…, the href) and French (CV_…, data-fr-href) -->
-        <a href="Resume_Baptiste_Moreau.pdf" data-fr-href="CV_Baptiste_Moreau.pdf" download class="btn btn-ghost">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
-          <span data-fr="CV Gameplay Programmer">Resume Gameplay Programmer</span>
-        </a>
-        <a href="Resume_Baptiste_Moreau_GD_GP.pdf" data-fr-href="CV_Baptiste_Moreau_GD_GP.pdf" download class="btn btn-ghost">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
-          <span data-fr="CV Game Designer &amp; Programmer">Resume Game Designer &amp; Programmer</span>
-        </a>
+      </div>
+      <!-- Three CVs next to index.html, each in English (Resume_…, the href) and French (CV_…, data-fr-href) -->
+      <div class="cv-block">
+        <p class="cv-label" data-fr="Télécharger mon CV">Download my resume</p>
+        <div class="cv-row">
+          <a href="Resume_Baptiste_Moreau.pdf" data-fr-href="CV_Baptiste_Moreau.pdf" download class="btn btn-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+            <span>Gameplay Programmer</span>
+          </a>
+          <a href="Resume_Baptiste_Moreau_GD_GP.pdf" data-fr-href="CV_Baptiste_Moreau_GD_GP.pdf" download class="btn btn-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+            <span>Game Designer &amp; Programmer</span>
+          </a>
+          <a href="Resume_Baptiste_Moreau_FullStack.pdf" data-fr-href="CV_Baptiste_Moreau_FullStack.pdf" download class="btn btn-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+            <span data-fr="Développeur Full Stack">Full Stack Developer</span>
+          </a>
+        </div>
       </div>
       </div>
 
