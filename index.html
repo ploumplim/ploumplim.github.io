@@ -300,7 +300,8 @@ body{ font-size:19.5px; }
 /* ============================================================
    8. SKILLS ("debug readout" style)
    ============================================================ */
-.skills{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+.skills{ display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+@media (max-width:1100px){ .skills{ grid-template-columns:repeat(2,1fr); } }
 .skill-col{
   background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px;
 }
@@ -494,6 +495,15 @@ body{ font-size:19.5px; }
           </ul>
         </div>
         <div class="skill-col reveal">
+          <h4>Web</h4>
+          <ul>
+            <li>JavaScript · Node.js</li>
+            <li>WebSocket · SSE</li>
+            <li>HTML / CSS</li>
+            <li data-fr="Sécurité · tests">Security · tests</li>
+          </ul>
+        </div>
+        <div class="skill-col reveal">
           <h4>Focus</h4>
           <ul>
             <li data-fr="Gameplay &amp; mécaniques">Gameplay &amp; mechanics</li>
@@ -545,7 +555,7 @@ body{ font-size:19.5px; }
   <!-- ===================== FOOTER ===================== -->
   <footer class="footer wrap">
     <span>© <span id="year"></span> Baptiste Moreau</span>
-    <span class="mono" data-fr="fait avec Rider · aucun moteur requis">made with Rider · no engine required</span>
+    <span class="mono" data-fr="écrit à la main en HTML, CSS et JavaScript · sans framework">hand-written HTML, CSS &amp; JavaScript · no framework</span>
   </footer>
 
 </div><!-- /.page -->
@@ -586,9 +596,9 @@ const PROJECTS = [
     role: "Solo Developer · Tools & Systems Programmer · UX/UI Designer",
     role_fr: "Développeur solo · Programmeur Outils & Systèmes · UX/UI Designer",
     hl: ["Tools & Systems Programmer", "Programmeur Outils & Systèmes"],
-    note: "A real-time companion app for Archipelago multiworld randomizers that I built on my own. It connects to the multiworld in read-only mode and, for each of my games in the room, shows what I can do, what's blocking me and what my friends are waiting for me to send, on a live map and without spoilers.",
-    note_fr: "Une application compagnon en temps réel pour les parties Archipelago multiworld, que j'ai développée seul. Elle se connecte à la partie en lecture seule et affiche, pour chacun de mes jeux de la room, ce que je peux faire, ce qui me bloque et ce que mes amis attendent de moi, sur une carte en direct et sans spoiler.",
-    tags: ["Node.js", "JavaScript", "WebSocket"],
+    note: "A real-time web app I built on my own: a Node.js server with zero dependencies talks to the game server over WebSocket and pushes updates to the page with Server-Sent Events. It tracks my Archipelago multiworld games live on a map, without spoilers. During a security audit I found a DNS rebinding flaw, then fixed it and covered it with automated tests.",
+    note_fr: "Une application web temps réel que j'ai développée seul : un serveur Node.js sans aucune dépendance échange avec le serveur de jeu en WebSocket et pousse les mises à jour à la page en Server-Sent Events. Elle suit en direct mes parties Archipelago multiworld sur une carte, sans spoiler. Lors d'un audit de sécurité, j'y ai trouvé une faille de DNS rebinding, que j'ai corrigée et couverte par des tests automatiques.",
+    tags: ["Node.js", "JavaScript", "WebSocket", "SSE", "Security", "Tests"],
     status: [{ label: "Used in real sessions", label_fr: "Utilisé en conditions réelles", hot: true }],
       media: {type : "image", src: "assets/IsleCompass/card.jpg"},
     links: [

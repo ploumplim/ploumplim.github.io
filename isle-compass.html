@@ -121,12 +121,16 @@
       <div class="lead">
         <p data-fr="<strong>Archipelago</strong> mélange plusieurs jeux en un seul « multiworld » : les objets dont un joueur a besoin sont cachés dans les jeux des autres, et inversement. On joue souvent <strong>plusieurs jeux à la fois</strong> en attendant les objets des autres, et on ne sait vite plus quoi faire ni où aller.">In <strong>Archipelago</strong>, several games are shuffled into one “multiworld”: the items one player needs are hidden in the other players' games, and the other way around. People often play <strong>several games at once</strong> while waiting for items from the others, and it's easy to lose track of what to do and where to go.</p>
         <p data-fr="J'ai conçu et développé seul <strong>Isle Compass</strong>, une <strong>application web en temps réel</strong> qui se connecte à la partie en <strong>lecture seule</strong> et répond à ces questions pour tous mes jeux d'une même room : ce qui est <strong>faisable</strong>, ce qui me <strong>bloque</strong> et ce que les autres <strong>attendent de moi</strong>, sans jamais dévoiler le contenu d'un check.">I designed and built <strong>Isle Compass</strong> on my own. It's a <strong>real-time web app</strong> that connects to the multiworld in <strong>read-only</strong> mode and answers those questions for all my games in a room: what's <strong>doable</strong>, what's <strong>blocking</strong> me and what the others <strong>are waiting for me to send</strong>, without ever revealing what a check contains.</p>
+        <p data-fr="Côté technique : un <strong>serveur Node.js sans aucune dépendance</strong> échange avec la partie en WebSocket et pousse les mises à jour à la page en <strong>Server-Sent Events</strong>. En auditant l'appli, j'ai trouvé une <strong>faille de DNS rebinding</strong> qui permettait à n'importe quel site de lire l'état des parties ; je l'ai corrigée et couverte par des tests automatiques (<a href=&quot;#security&quot;>détails plus bas</a>).">Under the hood: a <strong>Node.js server with zero dependencies</strong> talks to the game over WebSocket and pushes updates to the page with <strong>Server-Sent Events</strong>. While auditing the app, I found a <strong>DNS rebinding flaw</strong> that let any website read the game state; I fixed it and covered it with automated tests (<a href="#security">details below</a>).</p>
       </div>
 
       <div class="tags">
         <span class="tag">Node.js</span>
         <span class="tag">JavaScript</span>
         <span class="tag">WebSocket</span>
+        <span class="tag">Server-Sent Events</span>
+        <span class="tag" data-fr="Sécurité">Security</span>
+        <span class="tag" data-fr="Tests automatisés">Automated tests</span>
         <span class="tag" data-fr="Temps réel">Real-time</span>
         <span class="tag" data-fr="Zéro dépendance">Zero dependencies</span>
         <span class="tag" data-fr="Outils">Tooling</span>
@@ -319,7 +323,7 @@ refresh(delay = 2500) {
 
         <!-- ── SECURITY ── -->
         <div class="task">
-          <div class="task-body" style="grid-column:1 / -1">
+          <div class="task-body" id="security" style="grid-column:1 / -1;scroll-margin-top:90px">
             <p class="task-label" data-fr="Sécurité · Audit">Security · Audit</p>
             <h3 data-fr="Protéger un outil local">Protecting a local tool</h3>
             <p data-fr="En auditant l'appli, j'ai trouvé une vraie faille : par « <strong>DNS rebinding</strong> », n'importe quel site ouvert dans le navigateur pouvait se faire passer pour le tracker et lire l'état des parties, la clé du téléphone, voire l'image des fenêtres capturées. Je l'ai démontrée, corrigée, puis couverte par des tests automatiques.">While auditing the app, I found an actual vulnerability: through “<strong>DNS rebinding</strong>”, any website open in the browser could pretend to be the tracker and read the game state, the phone key, and even images of the captured windows. I proved it, fixed it and covered it with automated tests.</p>
