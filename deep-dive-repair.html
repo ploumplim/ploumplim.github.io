@@ -104,7 +104,7 @@
                 <ul>
                   <li data-fr="Séparation nette entre l'input et la logique de gameplay grâce aux action maps et aux callbacks">Clean separation between input and gameplay logic through action maps and callbacks</li>
                   <li data-fr="Chaque joueur est associé à un périphérique précis, pour que les inputs des deux robots ne se mélangent jamais">Each player is paired with a specific device, so inputs never get mixed up between the two robots</li>
-                  <li class="warn" data-fr="Reconnexion des manettes : une manette débranchée en pleine partie est détectée et <strong>réassociée au même joueur</strong>, pour qu'une déconnexion n'interrompe pas la partie">Controller reconnection: a controller unplugged mid-game is detected and <strong>paired back to the same player</strong>, so a disconnect doesn't end the run</li>
+                  <li class="warn" data-fr="Reconnexion des manettes : une manette débranchée en pleine partie est détectée et <strong>réassociée au même joueur</strong>, pour qu'une déconnexion n'arrête pas le jeu">Controller reconnection: a controller unplugged mid-game is detected and <strong>paired back to the same player</strong>, so a disconnect doesn't end the run</li>
                 </ul>
               </div>
             </div>
@@ -120,7 +120,7 @@
                 <p data-fr="Plutôt que de s'en remettre au comportement par défaut du Rigidbody d'Unity, le saut repose sur une physique réglée à la main, pour obtenir une courbe précise et agréable.">Instead of relying on Unity's default Rigidbody behavior, the jump uses hand-tuned physics to get a precise, satisfying arc.</p>
                 <ul>
                   <li data-fr="Montée et descente contrôlées, réglées pour un bon game feel">Controlled rise and fall, tuned for good game feel</li>
-                  <li data-fr="Sommet et atterrissage travaillés pour que le saut se lise clairement et reste facile à viser">Weighted apex and landing, so the jump reads clearly and is easy to aim</li>
+                  <li data-fr="Sommet et atterrissage travaillés pour que le saut se lise clairement et que la réception soit facile à viser">Weighted apex and landing, so the jump reads clearly and is easy to aim</li>
                   <li data-fr="Hauteur constante quel que soit le frame rate, grâce à une physique à pas fixe">Same height at any frame rate, thanks to fixed-step physics</li>
                 </ul>
               </div>
@@ -234,7 +234,7 @@ public void Throw()
 
       <p data-fr="Les tâches sont le cœur du gameplay et ont donc occupé une grande partie de la production. Elles sont le seul moyen d'action du joueur et servent à la fois de mécanique de progression et de système de survie.">Tasks are the core of the gameplay, so they took up a large part of production. They're the player's only way to act, and they serve as both the progression mechanic and the survival system.</p>
       <p data-fr="Chaque tâche devait être <strong>rapide à comprendre</strong>, se dérouler <strong>sans accroc</strong> et garder un <strong>flow naturel</strong>, pour que le jeu conserve un bon rythme.">Each task had to be <strong>quick to understand</strong>, play out <strong>smoothly</strong> and keep a <strong>natural flow</strong>, so the game kept a good pace.</p>
-      <p data-fr="Nous voulions une activité répétitive qui ne devienne jamais ennuyeuse. Chaque tâche devait donc <strong>prendre un peu de temps au joueur</strong>, sans jamais se terminer instantanément, pour que le chrono de la partie, qui s'écoule lentement, mette la pression. Nous sommes arrivés à <strong>7 tâches différentes</strong> et 1 tâche secondaire.">We wanted a repetitive activity that would never get boring. Each task had to <strong>take the player a bit of time</strong> and never finish instantly, so that it would play against the match timer slowly running down. We ended up with <strong>7 different tasks</strong> and 1 secondary task.</p>
+      <p data-fr="Nous voulions une activité répétitive qui ne devienne jamais ennuyeuse. Chaque tâche devait donc <strong>demander un peu de temps au joueur</strong>, sans jamais se terminer instantanément, pour que le chrono de la partie, qui s'écoule lentement, mette la pression. Nous sommes arrivés à <strong>7 tâches différentes</strong> et 1 tâche secondaire.">We wanted a repetitive activity that would never get boring. Each task had to <strong>take the player a bit of time</strong> and never finish instantly, so that it would play against the match timer slowly running down. We ended up with <strong>7 different tasks</strong> and 1 secondary task.</p>
 
       <!-- code: task architecture (Task.cs, TaskManager.cs, Controller2D.Interacting) -->
       <details class="code-block">
