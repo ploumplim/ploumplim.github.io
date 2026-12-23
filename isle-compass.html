@@ -165,7 +165,7 @@
         <div class="node"><b data-fr="Page web en direct">Live web page</b><span data-fr="PC, et téléphone sur le même Wi-Fi">PC, and phone on the same Wi-Fi</span></div>
       </div>
       <div class="arch">
-        <div class="node"><b>Universal Tracker</b><span data-fr="Piloté sans fenêtre : la vraie logique de chaque jeu">Driven headless: each game's real logic</span></div>
+        <div class="node"><b>Universal Tracker</b><span data-fr="Piloté en arrière-plan : la vraie logique de chaque jeu">Driven headless: each game's real logic</span></div>
         <div class="node"><b data-fr="Packs PopTracker">PopTracker packs</b><span data-fr="Cartes et positions des lieux">Maps and location positions</span></div>
         <div class="node"><b data-fr="Page de suivi publique">Public tracker page</b><span data-fr="Progression de chaque joueur de la room">Every player's progress in the room</span></div>
         <div class="node"><b>Discord</b><span data-fr="Webhook optionnel : items reçus, joueur bloqué">Optional webhook: items received, player stuck</span></div>
@@ -204,7 +204,7 @@
         <h2 data-fr="Programmation : les systèmes">Programming: the systems</h2>
       </div>
 
-      <p data-fr="Un serveur <strong>Node.js sans aucune dépendance</strong> fait tout le travail lourd ; la page n'affiche que le résultat, mis à jour en direct.">A <strong>Node.js server with zero dependencies</strong> does all the heavy work; the page only shows the result, updated live.</p>
+      <p data-fr="Un serveur <strong>Node.js sans aucune dépendance</strong> assure l'essentiel du travail ; la page n'affiche que le résultat, mis à jour en direct.">A <strong>Node.js server with zero dependencies</strong> does all the heavy work; the page only shows the result, updated live.</p>
 
       <div class="sys-tasks">
 
@@ -216,7 +216,7 @@
           <div class="task-body">
             <p class="task-label" data-fr="Logique · Universal Tracker">Logic · Universal Tracker</p>
             <h3 data-fr="La vraie logique de chaque jeu">Each game's real logic</h3>
-            <p data-fr="Plutôt que de réécrire la logique de chaque jeu, le serveur <strong>pilote le Universal Tracker sans fenêtre</strong> : il lui envoie des commandes et lit ses réponses pour savoir quels checks sont faisables et ce qui manque à chacun des autres joueurs.">Instead of rewriting each game's logic, the server <strong>drives the Universal Tracker headless</strong>: it sends commands and reads the answers to find out which checks are doable and what each of the other players is missing.</p>
+            <p data-fr="Plutôt que de réécrire la logique de chaque jeu, le serveur <strong>pilote le Universal Tracker en arrière-plan</strong> : il lui envoie des commandes et lit ses réponses pour savoir quels checks sont faisables et ce qui manque à chacun des autres joueurs.">Instead of rewriting each game's logic, the server <strong>drives the Universal Tracker headless</strong>: it sends commands and reads the answers to find out which checks are doable and what each of the other players is missing.</p>
             <p data-fr="Il additionne ensuite ces manques par item (« cet item ouvrirait 14 checks à lui seul »). C'est ce qui alimente le <strong>conseil de hint</strong> : quel item demander une fois qu'on a assez de points, sans jamais dire où il se trouve.">It then totals those needs per item (“this item alone would open 14 checks”). That's what drives the <strong>hint advice</strong>: which item to ask for once the player has enough points, without ever saying where it is.</p>
             <details class="code-block">
               <summary><span data-fr="Voir le code · ut.mjs, une console pilotée par messages">See the code · ut.mjs, a console driven by messages</span><span class="file">JS</span></summary>

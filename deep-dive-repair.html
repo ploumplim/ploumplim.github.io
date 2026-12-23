@@ -88,9 +88,9 @@
                 <h2 data-fr="Contrôleur du personnage">Character controller</h2>
             </div>
 
-            <p data-fr="Le choix de la coopération locale était délibéré : partager le même écran rend la coordination <strong>physique et immédiate</strong>. Même le déplacement se fait à deux : les joueurs peuvent <strong>se lancer l'un l'autre</strong> à travers le sous-marin.">Local co-op was a deliberate design choice: sharing one screen makes coordination <strong>physical and immediate</strong>. Movement itself is cooperative: players can <strong>throw each other</strong> across the submarine.</p>
+            <p data-fr="Nous avons choisi la coopération locale à dessein : partager le même écran rend la coordination <strong>physique et immédiate</strong>. Même le déplacement se fait à deux : les joueurs peuvent <strong>se lancer l'un l'autre</strong> à travers le sous-marin.">Local co-op was a deliberate design choice: sharing one screen makes coordination <strong>physical and immediate</strong>. Movement itself is cooperative: players can <strong>throw each other</strong> across the submarine.</p>
 
-            <p data-fr="Côté programmation, j'ai développé le <strong>contrôleur du personnage</strong> : la couche d'input qui gère deux joueurs en local, et la physique custom derrière tout ce que font les robots (se déplacer, sauter, lancer). Je voulais un contrôleur <strong>réactif et prévisible</strong>, qui tienne aussi le coup pendant les sessions canapé où l'on débranche et rebranche les manettes.">On the programming side, I built the <strong>character controller</strong>: the input layer that handles two local players, and the custom physics behind everything the robots do (moving, jumping and throwing). I wanted the controller to feel <strong>responsive and predictable</strong>, and to hold up in couch sessions where controllers get unplugged and plugged back in.</p>
+            <p data-fr="Côté programmation, j'ai développé le <strong>contrôleur du personnage</strong> : la couche d'input qui gère deux joueurs en local, et la physique sur mesure derrière tout ce que font les robots (se déplacer, sauter, lancer). Je voulais un contrôleur <strong>réactif et prévisible</strong>, qui tienne aussi le coup pendant les sessions canapé où l'on débranche et rebranche les manettes.">On the programming side, I built the <strong>character controller</strong>: the input layer that handles two local players, and the custom physics behind everything the robots do (moving, jumping and throwing). I wanted the controller to feel <strong>responsive and predictable</strong>, and to hold up in couch sessions where controllers get unplugged and plugged back in.</p>
 
             <!-- ── INPUT SYSTEM ── -->
             <div class="task">
@@ -120,7 +120,7 @@
                 <p data-fr="Plutôt que de s'en remettre au comportement par défaut du Rigidbody d'Unity, le saut repose sur une physique réglée à la main, pour obtenir une courbe précise et agréable.">Instead of relying on Unity's default Rigidbody behavior, the jump uses hand-tuned physics to get a precise, satisfying arc.</p>
                 <ul>
                   <li data-fr="Montée et descente contrôlées, réglées pour un bon game feel">Controlled rise and fall, tuned for good game feel</li>
-                  <li data-fr="Sommet et atterrissage pondérés pour que le saut se lise clairement et reste facile à viser">Weighted apex and landing, so the jump reads clearly and is easy to aim</li>
+                  <li data-fr="Sommet et atterrissage travaillés pour que le saut se lise clairement et reste facile à viser">Weighted apex and landing, so the jump reads clearly and is easy to aim</li>
                   <li data-fr="Hauteur constante quel que soit le frame rate, grâce à une physique à pas fixe">Same height at any frame rate, thanks to fixed-step physics</li>
                 </ul>
               </div>
@@ -211,8 +211,8 @@ public void Throw()
               </div>
               <div class="task-body">
                 <p class="task-label" data-fr="Physique · Gravité">Physics · Gravity</p>
-                <h3 data-fr="Gravité custom">Custom gravity</h3>
-                <p data-fr="Chaque personnage utilise un <strong>modèle de gravité custom</strong> plutôt que la gravité globale d'Unity, ce qui donne un contrôle total sur la façon dont les robots tombent et sur leur poids ressenti.">Each character uses a <strong>custom gravity model</strong> instead of Unity's global gravity, which gives full control over how the robots fall and how heavy they feel.</p>
+                <h3 data-fr="Gravité sur mesure">Custom gravity</h3>
+                <p data-fr="Chaque personnage utilise un <strong>modèle de gravité sur mesure</strong> plutôt que la gravité globale d'Unity, ce qui donne un contrôle total sur la façon dont les robots tombent et sur leur poids ressenti.">Each character uses a <strong>custom gravity model</strong> instead of Unity's global gravity, which gives full control over how the robots fall and how heavy they feel.</p>
                 <ul>
                   <li data-fr="Gravité réglée personnage par personnage, indépendamment du reste de la physique">Gravity tuned per character, independently from the rest of the physics</li>
                   <li data-fr="Gravité de chute plus forte pour une descente plus nerveuse et moins flottante">Stronger fall gravity for a snappier, less floaty descent</li>
@@ -234,7 +234,7 @@ public void Throw()
 
       <p data-fr="Les tâches sont le cœur du gameplay et ont donc occupé une grande partie de la production. Elles sont le seul moyen d'action du joueur et servent à la fois de mécanique de progression et de système de survie.">Tasks are the core of the gameplay, so they took up a large part of production. They're the player's only way to act, and they serve as both the progression mechanic and the survival system.</p>
       <p data-fr="Chaque tâche devait être <strong>rapide à comprendre</strong>, se dérouler <strong>sans accroc</strong> et garder un <strong>flow naturel</strong>, pour que le jeu conserve un bon rythme.">Each task had to be <strong>quick to understand</strong>, play out <strong>smoothly</strong> and keep a <strong>natural flow</strong>, so the game kept a good pace.</p>
-      <p data-fr="Nous voulions une activité répétitive qui ne devienne jamais ennuyeuse. Chaque tâche devait donc <strong>prendre un peu de temps au joueur</strong>, sans jamais se terminer instantanément, pour jouer contre le chrono de la partie qui s'écoule lentement. Nous sommes arrivés à <strong>7 tâches différentes</strong> et 1 tâche secondaire.">We wanted a repetitive activity that would never get boring. Each task had to <strong>take the player a bit of time</strong> and never finish instantly, so that it would play against the match timer slowly running down. We ended up with <strong>7 different tasks</strong> and 1 secondary task.</p>
+      <p data-fr="Nous voulions une activité répétitive qui ne devienne jamais ennuyeuse. Chaque tâche devait donc <strong>prendre un peu de temps au joueur</strong>, sans jamais se terminer instantanément, pour que le chrono de la partie, qui s'écoule lentement, mette la pression. Nous sommes arrivés à <strong>7 tâches différentes</strong> et 1 tâche secondaire.">We wanted a repetitive activity that would never get boring. Each task had to <strong>take the player a bit of time</strong> and never finish instantly, so that it would play against the match timer slowly running down. We ended up with <strong>7 different tasks</strong> and 1 secondary task.</p>
 
       <!-- code: task architecture (Task.cs, TaskManager.cs, Controller2D.Interacting) -->
       <details class="code-block">
@@ -324,7 +324,7 @@ public void Interacting()
           <details class="code-block">
             <summary><span data-fr="Voir le code · apparition par zones">See the code · zone-based spawning</span><span class="file">C#</span></summary>
             <div class="code-meta">
-              <span data-fr="L'écran est découpé en 12 zones ; une tâche endormie n'apparaît que hors des zones des deux joueurs.">The screen is split into 12 areas; a sleeping task only spawns outside both players' areas.</span>
+              <span data-fr="L'écran est découpé en 12 zones ; une tâche inactive n'apparaît que hors des zones des deux joueurs.">The screen is split into 12 areas; a sleeping task only spawns outside both players' areas.</span>
             </div>
 <pre><code class="language-csharp">// TaskSpawnerManager.cs — carried by every task and every player
 public enum ScreenArea
@@ -557,7 +557,7 @@ private void Update()
           <p data-fr="Pour terminer la tâche, le joueur doit appuyer sur le bouton au moment exact indiqué par un repère visuel ou sonore.">To complete the task, the player presses the button at the exact moment shown by a visual or audio cue.</p>
           <ul>
             <li data-fr="Geste simple et facile à réaliser">Simple and easy to perform</li>
-            <li data-fr="Ajoute une part de skill fondée sur la précision du timing">Adds a skill element based on timing precision</li>
+            <li data-fr="Demande de l'adresse : tout repose sur la précision du timing">Adds a skill element based on timing precision</li>
           </ul>
           <details class="code-block">
             <summary><span data-fr="Voir le code · HitTiimingTask">See the code · HitTiimingTask</span><span class="file">C#</span></summary>
